@@ -24,7 +24,7 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Ejecutar el Scraper
-        run: python scraper.py
+        run: python bus.py
 
       - name: Guardar los nuevos JSON (Commit & Push)
         run: |
