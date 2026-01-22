@@ -1,0 +1,35 @@
+name: Actualizar Agenda Deportes
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Se ejecuta cada 6 horas automáticamente
+  workflow_dispatch:      # Esto permite que aparezca el botón para darle manual
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write     # Permiso para guardar los archivos generados
+
+    steps:
+      - name: Chequear código del repositorio
+        uses: actions/checkout@v3
+
+      - name: Instalar Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      - name: Instalar librerías necesarias
+        run: pip install requests beautifulsoup4
+
+      - name: Ejecutar el Scraper
+        run: python scraper.py
+
+      - name: Guardar los nuevos JSON (Commit & Push)
+        run: |
+          git config --global user.name 'UpdateBot'
+          git config --global user.email 'bot@noreply.github.com'
+          git add agenda_*.json
+          git commit -m "Auto-update agendas" || exit 0
+          git push
