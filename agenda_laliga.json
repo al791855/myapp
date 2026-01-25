@@ -7,69 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Levante",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "24/01/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/01/2026",
-            "hora": "14:00",
-            "local": "Rayo Vallecano",
-            "visitante": "Osasuna",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/01/2026",
-            "hora": "16:15",
-            "local": "Valencia CF",
-            "visitante": "Espanyol",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/01/2026",
-            "hora": "18:30",
-            "local": "Sevilla FC",
-            "visitante": "Athletic Club",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/01/2026",
-            "hora": "21:00",
-            "local": "Villarreal",
-            "visitante": "Real Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / M+ LALIGA 2 (M57 O112) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "25/01/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "25/01/2026",
             "hora": "14:00",
             "local": "At. Madrid",
             "visitante": "Mallorca",
@@ -80,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/01/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "FC Barcelona",
             "visitante": "Real Oviedo",
@@ -91,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/01/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Sociedad",
             "visitante": "Celta",
@@ -102,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/01/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Alavés",
             "visitante": "Real Betis",
