@@ -2,14 +2,14 @@ name: Actualizar Agenda Deportes
 
 on:
   schedule:
-    - cron: '27 */6 * * *' # Se ejecuta cada 6 horas automáticamente
-  workflow_dispatch:      # Esto permite que aparezca el botón para darle manual
+    - cron: '27 */6 * * *' # Se ejecuta cada 6 horas en el minuto 27 (hora valle)
+  workflow_dispatch:      # Permite el botón manual
 
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write     # Permiso para guardar los archivos generados
+      contents: write     # Permiso vital para guardar cambios
 
     steps:
       - name: Chequear código del repositorio
@@ -28,8 +28,18 @@ jobs:
 
       - name: Guardar los nuevos JSON (Commit & Push)
         run: |
+          # 1. Configurar identidad del Bot
           git config --global user.name 'UpdateBot'
           git config --global user.email 'bot@noreply.github.com'
+          
+          # 2. Añadir los archivos generados
           git add agenda_*.json
-          git commit -m "Auto-update agendas" || exit 0
-          git push
+          
+          # 3. Hacer commit SOLO si hay cambios (evita errores si no hay partidos nuevos)
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update agendas"
+          
+          # 4. PASO CRUCIAL: Descargar cambios remotos para evitar el error "fetch first"
+          git pull --rebase origin main
+          
+          # 5. Subir a GitHub
+          git push origin main
