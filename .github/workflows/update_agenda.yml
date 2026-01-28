@@ -2,7 +2,7 @@ name: Actualizar Agenda Deportes
 
 on:
   schedule:
-    - cron: '27 */6 * * *' # Se ejecuta cada 6 horas en el minuto 27 (hora valle)
+    - cron: '33 */6 * * *' # Se ejecuta cada 6 horas en el minuto 33
   workflow_dispatch:      # Permite el botón manual
 
 jobs:
@@ -33,19 +33,17 @@ jobs:
           git config --global user.email 'bot@noreply.github.com'
           
           # 2. EL ARREGLO DEFINITIVO: Reset Soft
-          # Nos traemos la info de la nube pero NO tocamos nuestros archivos generados
           git fetch origin main
-          
-          # Movemos el historial del bot para que coincida con la nube, 
-          # pero manteniendo los JSON nuevos listos para subir.
           git reset --soft origin/main
           
           # 3. Añadimos los archivos
           git add agenda_*.json
           
           # 4. Hacemos el commit (solo si hay cambios)
-          # "diff --cached" mira los archivos que acabamos de añadir
           git diff --cached --quiet || git commit -m "Auto-update agendas"
           
-          # 5. Subimos (ahora entrará limpio porque estamos alineados)
+          # 5. Subimos los cambios
           git push origin main
+
+      - name: Mantener vivo el bot
+        uses: gautamkrishnar/keepalive-workflow@v1
