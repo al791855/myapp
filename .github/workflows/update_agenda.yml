@@ -2,7 +2,7 @@ name: Actualizar Agenda Deportes
 
 on:
   schedule:
-    - cron: '27 */3 * * *' # Se ejecuta cada 3 horas en el minuto 27
+    - cron: '28 */3 * * *' # Se ejecuta cada 3 horas en el minuto 28
   workflow_dispatch:      # Permite el botón manual
 
 jobs:
