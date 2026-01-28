@@ -2,7 +2,7 @@ name: Actualizar Agenda Deportes
 
 on:
   schedule:
-    - cron: '33 */6 * * *' # Se ejecuta cada 6 horas en el minuto 33
+    - cron: '27 */3 * * *' # Se ejecuta cada 3 horas en el minuto 27
   workflow_dispatch:      # Permite el botón manual
 
 jobs:
@@ -44,6 +44,3 @@ jobs:
           
           # 5. Subimos los cambios
           git push origin main
-
-      - name: Mantener vivo el bot
-        uses: gautamkrishnar/keepalive-workflow@v1
