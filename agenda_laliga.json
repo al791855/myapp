@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Mallorca",
-            "visitante": "Sevilla FC",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Teledeporte / RTVE Play / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
             "titulo": "06/02/2026"
         },
         {
@@ -202,7 +187,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
         },
         {
             "isHeader": true,
@@ -284,45 +269,27 @@
         },
         {
             "isHeader": true,
-            "titulo": "22/02/2026"
+            "titulo": "20/02/2026"
         },
         {
             "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "Celta",
-            "visitante": "Mallorca",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
+            "fecha": "20/02/2026",
+            "hora": "21:00",
+            "local": "Athletic Club",
+            "visitante": "Elche",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "21/02/2026"
         },
         {
             "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "Real Betis",
-            "visitante": "Rayo Vallecano",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "Villarreal",
-            "visitante": "Valencia CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
+            "fecha": "21/02/2026",
+            "hora": "14:00",
             "local": "Real Sociedad",
             "visitante": "Real Oviedo",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
@@ -332,8 +299,45 @@
         },
         {
             "isHeader": false,
+            "fecha": "21/02/2026",
+            "hora": "16:15",
+            "local": "Real Betis",
+            "visitante": "Rayo Vallecano",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/02/2026",
+            "hora": "18:30",
+            "local": "Osasuna",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/02/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Espanyol",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "22/02/2026"
+        },
+        {
+            "isHeader": false,
             "fecha": "22/02/2026",
-            "hora": "18:00",
+            "hora": "14:00",
             "local": "Getafe",
             "visitante": "Sevilla FC",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
@@ -344,18 +348,7 @@
         {
             "isHeader": false,
             "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "At. Madrid",
-            "visitante": "Espanyol",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
+            "hora": "16:15",
             "local": "FC Barcelona",
             "visitante": "Levante",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
@@ -366,29 +359,33 @@
         {
             "isHeader": false,
             "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "Osasuna",
-            "visitante": "Real Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "hora": "18:30",
+            "local": "Celta",
+            "visitante": "Mallorca",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
             "liga": "La Liga EA Sports",
             "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
             "fecha": "22/02/2026",
-            "hora": "18:00",
-            "local": "Athletic Club",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "hora": "21:00",
+            "local": "Villarreal",
+            "visitante": "Valencia CF",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "23/02/2026"
         },
         {
             "isHeader": false,
-            "fecha": "22/02/2026",
-            "hora": "18:00",
+            "fecha": "23/02/2026",
+            "hora": "21:00",
             "local": "Alavés",
             "visitante": "Girona",
             "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
@@ -508,7 +505,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121219073017_oviedo.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "liga": "La Liga EA Sports",
-            "canal": "Canal por confirmar"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
         },
         {
             "isHeader": true,
