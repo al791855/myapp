@@ -8,21 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "21:00",
-            "local": "Albacete",
-            "visitante": "FC Barcelona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "liga": "Copa del Rey",
-            "canal": "La 1 TVE / RTVE Play / TV3 (Cataluña)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "04/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "04/02/2026",
-            "hora": "21:00",
             "local": "Valencia CF",
             "visitante": "Athletic Club",
             "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Alavés",
             "visitante": "Real Sociedad",
