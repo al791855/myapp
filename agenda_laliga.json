@@ -160,12 +160,12 @@
             "isHeader": false,
             "fecha": "14/02/2026",
             "hora": "16:15",
-            "local": "Rayo Vallecano",
-            "visitante": "At. Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "local": "Getafe",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / DAZN LaLiga 2 (M58 O114) / LaLiga TV Bar"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
@@ -208,12 +208,12 @@
             "isHeader": false,
             "fecha": "15/02/2026",
             "hora": "16:15",
-            "local": "Getafe",
-            "visitante": "Villarreal",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "local": "Rayo Vallecano",
+            "visitante": "At. Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+            "canal": "DAZN LaLiga (M55 O113) / DAZN LaLiga 2 (M58 O114) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
