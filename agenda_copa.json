@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "13:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "RFEF.es / Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Teledeporte / RTVE Play / RFEF TV YouTube"
-        },
-        {
-            "isHeader": true,
             "titulo": "11/02/2026"
         },
         {
