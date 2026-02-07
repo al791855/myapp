@@ -29,17 +29,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Sevilla FC",
-            "visitante": "Girona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Sociedad",
             "visitante": "Elche",
@@ -62,6 +51,17 @@
             "escudo2": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
             "liga": "La Liga EA Sports",
             "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/02/2026",
+            "hora": "16:15",
+            "local": "Sevilla FC",
+            "visitante": "Girona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
         },
         {
             "isHeader": false,
