@@ -291,12 +291,38 @@
         },
         {
             "isHeader": true,
-            "titulo": "01/03/2026"
+            "titulo": "27/02/2026"
         },
         {
             "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
+            "fecha": "27/02/2026",
+            "hora": "20:30",
+            "local": "Albacete",
+            "visitante": "UD Almería",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": true,
+            "titulo": "28/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/02/2026",
+            "hora": "16:15",
+            "local": "Real Zaragoza",
+            "visitante": "Burgos CF",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/02/2026",
+            "hora": "18:30",
             "local": "Real Valladolid",
             "visitante": "Huesca",
             "escudo1": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
@@ -306,41 +332,56 @@
         },
         {
             "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Eibar",
-            "visitante": "Cádiz CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
+            "fecha": "28/02/2026",
+            "hora": "18:30",
+            "local": "Granada CF",
+            "visitante": "Málaga",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
             "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/02/2026",
+            "hora": "21:00",
+            "local": "CD Castellón",
+            "visitante": "Racing Santander",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "01/03/2026"
         },
         {
             "isHeader": false,
             "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Córdoba",
-            "visitante": "FC Andorra",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
+            "hora": "14:00",
+            "local": "Real Sociedad B",
+            "visitante": "Deportivo",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
             "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / CayoTV YouTube (ver) / GOL (Síguelo en directo) / TVG (Galicia)"
         },
         {
             "isHeader": false,
             "fecha": "01/03/2026",
-            "hora": "18:00",
+            "hora": "16:15",
             "local": "Sporting Gijón",
             "visitante": "Leganés",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
             "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
         },
         {
             "isHeader": false,
             "fecha": "01/03/2026",
-            "hora": "18:00",
+            "hora": "16:15",
             "local": "Mirandés",
             "visitante": "AD Ceuta",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218094206_mirandes.webp",
@@ -351,62 +392,7 @@
         {
             "isHeader": false,
             "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Granada CF",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Real Zaragoza",
-            "visitante": "Burgos CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Albacete",
-            "visitante": "UD Almería",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "Real Sociedad B",
-            "visitante": "Deportivo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
-            "local": "CD Castellón",
-            "visitante": "Racing Santander",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/03/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Cultural Leonesa",
             "visitante": "UD Las Palmas",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
@@ -415,46 +401,54 @@
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
+            "isHeader": false,
+            "fecha": "01/03/2026",
+            "hora": "21:00",
+            "local": "Eibar",
+            "visitante": "Cádiz CF",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
             "isHeader": true,
-            "titulo": "08/03/2026"
+            "titulo": "02/03/2026"
         },
         {
             "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Deportivo",
-            "visitante": "Granada CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
+            "fecha": "02/03/2026",
+            "hora": "20:30",
+            "local": "Córdoba",
+            "visitante": "FC Andorra",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
-            "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Málaga",
-            "visitante": "Real Valladolid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "isHeader": true,
+            "titulo": "06/03/2026"
         },
         {
             "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "UD Almería",
-            "visitante": "Cultural Leonesa",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
+            "fecha": "06/03/2026",
+            "hora": "20:30",
+            "local": "Cádiz CF",
+            "visitante": "Real Zaragoza",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
             "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / CayoTV YouTube (ver) / Canal Sur / Aragón Deporte / GOL (Síguelo en directo) / Aragón TV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "07/03/2026"
         },
         {
             "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
+            "fecha": "07/03/2026",
+            "hora": "16:15",
             "local": "Huesca",
             "visitante": "Albacete",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218094125_huesca.webp",
@@ -464,8 +458,45 @@
         },
         {
             "isHeader": false,
+            "fecha": "07/03/2026",
+            "hora": "16:15",
+            "local": "Real Sociedad B",
+            "visitante": "CD Castellón",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/03/2026",
+            "hora": "18:30",
+            "local": "Burgos CF",
+            "visitante": "Mirandés",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094206_mirandes.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/03/2026",
+            "hora": "21:00",
+            "local": "Málaga",
+            "visitante": "Real Valladolid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "08/03/2026"
+        },
+        {
+            "isHeader": false,
             "fecha": "08/03/2026",
-            "hora": "18:00",
+            "hora": "14:00",
             "local": "UD Las Palmas",
             "visitante": "AD Ceuta",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
@@ -476,18 +507,29 @@
         {
             "isHeader": false,
             "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Racing Santander",
-            "visitante": "Córdoba",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
+            "hora": "16:15",
+            "local": "FC Andorra",
+            "visitante": "Sporting Gijón",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
             "isHeader": false,
             "fecha": "08/03/2026",
-            "hora": "18:00",
+            "hora": "18:30",
+            "local": "Racing Santander",
+            "visitante": "Córdoba",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/03/2026",
+            "hora": "18:30",
             "local": "Leganés",
             "visitante": "Eibar",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
@@ -498,44 +540,26 @@
         {
             "isHeader": false,
             "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Cádiz CF",
-            "visitante": "Real Zaragoza",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
+            "hora": "21:00",
+            "local": "Deportivo",
+            "visitante": "Granada CF",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
             "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "09/03/2026"
         },
         {
             "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Real Sociedad B",
-            "visitante": "CD Castellón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "Burgos CF",
-            "visitante": "Mirandés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094206_mirandes.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "08/03/2026",
-            "hora": "18:00",
-            "local": "FC Andorra",
-            "visitante": "Sporting Gijón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
+            "fecha": "09/03/2026",
+            "hora": "20:30",
+            "local": "UD Almería",
+            "visitante": "Cultural Leonesa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
