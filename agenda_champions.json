@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "18:45",
-            "local": "Galatasaray",
-            "visitante": "Juventus",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20170117094900-juventus.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Borussia Dortmund",
-            "visitante": "Atalanta",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Benfica",
-            "visitante": "Real Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121220121122_sporting-de-lisboa-benfica.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "AS Monaco",
-            "visitante": "PSG",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180846-monaco.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "18/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/02/2026",
-            "hora": "18:45",
             "local": "Qarabag FK",
             "visitante": "Newcastle",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130813080725-qarabag-fk.webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "18/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Olympiacos",
             "visitante": "Bayer Leverkusen",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "18/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Club Brugge",
             "visitante": "At. Madrid",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "18/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Bodø/Glimt",
             "visitante": "Inter Milan",
