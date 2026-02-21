@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Athletic Club",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / Teledeporte / RTVE Play / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "21/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/02/2026",
             "hora": "14:00",
             "local": "Real Sociedad",
             "visitante": "Real Oviedo",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Real Betis",
             "visitante": "Rayo Vallecano",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Osasuna",
             "visitante": "Real Madrid",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "At. Madrid",
             "visitante": "Espanyol",
