@@ -7,54 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Sunderland",
-            "visitante": "Fulham",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M72 O114) / DAZN 2 Bar (Movistar-149)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Nottingham Forest",
-            "visitante": "Liverpool",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Crystal Palace",
-            "visitante": "Wolverhampton",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 4 (M197)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "17:30",
-            "local": "Tottenham",
-            "visitante": "Arsenal",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-            "liga": "Premier League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (305) / DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148) / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "23/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/02/2026",
             "hora": "21:00",
             "local": "Everton",
             "visitante": "Manchester Utd.",
