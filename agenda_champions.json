@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "24/02/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "24/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "At. Madrid",
             "visitante": "Club Brugge",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Bayer Leverkusen",
             "visitante": "Olympiacos",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Inter Milan",
             "visitante": "Bodø/Glimt",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Newcastle",
             "visitante": "Qarabag FK",
