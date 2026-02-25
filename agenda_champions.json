@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "18:45",
-            "local": "At. Madrid",
-            "visitante": "Club Brugge",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Bayer Leverkusen",
-            "visitante": "Olympiacos",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101622_bayer-leverkusen.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104850_olympiacos.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 2 (M61 O117) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Inter Milan",
-            "visitante": "Bodø/Glimt",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Newcastle",
-            "visitante": "Qarabag FK",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130813080725-qarabag-fk.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 5 (M181 O433) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "25/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "25/02/2026",
-            "hora": "18:45",
             "local": "Atalanta",
             "visitante": "Borussia Dortmund",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "PSG",
             "visitante": "AS Monaco",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Juventus",
             "visitante": "Galatasaray",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "25/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Madrid",
             "visitante": "Benfica",
