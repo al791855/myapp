@@ -13,7 +13,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
@@ -28,7 +28,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -39,7 +39,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
             "liga": "Premier League",
-            "canal": "DAZN 2 (M72 O114) / DAZN 2 Bar (Movistar-149)"
+            "canal": "DAZN 2 (M72) / DAZN 2 Bar (M149)"
         },
         {
             "isHeader": false,
@@ -50,7 +50,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20160826122526-west-ham.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -72,7 +72,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
@@ -87,7 +87,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
             "liga": "Premier League",
-            "canal": "DAZN 2 (M72 O114) / DAZN 2 Bar (Movistar-149)"
+            "canal": "DAZN 2 (M72) / DAZN 2 Bar (M149)"
         },
         {
             "isHeader": false,
@@ -98,7 +98,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -120,7 +120,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
             "liga": "Premier League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (305) / DAZN 1 (M71 O113) / DAZN 1 Bar (Movistar-148) / M+ Liga de Campeones (M60 O115)"
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (305) / DAZN 1 (M71) / DAZN 1 Bar (M148) / M+ Liga de Campeones (M60 O115)"
         },
         {
             "isHeader": true,
@@ -168,7 +168,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (Movistar-148)"
+            "canal": "DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
