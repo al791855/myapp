@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "12:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "UEFA TV / UEFA TV PPV / Movistar Plus+ (M7): VER PARTIDO / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": true,
             "titulo": "10/03/2026"
         },
         {

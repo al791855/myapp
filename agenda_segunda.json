@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Albacete",
-            "visitante": "UD Almería",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "28/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "28/02/2026",
             "hora": "16:15",
             "local": "Real Zaragoza",
             "visitante": "Burgos CF",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Valladolid",
             "visitante": "Huesca",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Granada CF",
             "visitante": "Málaga",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/02/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "CD Castellón",
             "visitante": "Racing Santander",
