@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "03/03/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "03/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Everton",
             "visitante": "Burnley",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Leeds Utd",
             "visitante": "Sunderland",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Bournemouth",
             "visitante": "Brentford",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:15",
             "local": "Wolverhampton",
             "visitante": "Liverpool",
