@@ -13,7 +13,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 2 (M61 O117)"
+            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": false,
@@ -24,7 +24,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101622_bayer-leverkusen.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 5 (M181 O433)"
+            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 5 (M181 O433)"
         },
         {
             "isHeader": false,
@@ -35,7 +35,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
             "liga": "Champions League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ Liga de Campeones (M60 O115)"
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": false,
@@ -46,7 +46,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118)"
+            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": true,
@@ -72,7 +72,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
+            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": false,
@@ -83,7 +83,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
+            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": false,
@@ -94,7 +94,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
+            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 5 (M181 O433)"
         }
     ]
 }
