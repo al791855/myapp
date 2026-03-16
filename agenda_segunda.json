@@ -7,65 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "14:00",
-            "local": "Córdoba",
-            "visitante": "Real Sociedad B",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Granada CF",
-            "visitante": "FC Andorra",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Eibar",
-            "visitante": "Burgos CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO / LaLiga TV M3"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Málaga",
-            "visitante": "Huesca",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094125_huesca.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Sporting Gijón",
-            "visitante": "CD Castellón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "16/03/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/03/2026",
             "hora": "20:30",
             "local": "Albacete",
             "visitante": "UD Las Palmas",
