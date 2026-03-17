@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "17/03/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "17/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Sporting CP",
             "visitante": "Bodø/Glimt",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Arsenal",
             "visitante": "Bayer Leverkusen",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Manchester City",
             "visitante": "Real Madrid",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Chelsea",
             "visitante": "PSG",

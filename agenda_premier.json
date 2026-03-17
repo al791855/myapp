@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Brentford",
-            "visitante": "Wolverhampton",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
             "titulo": "20/03/2026"
         },
         {
