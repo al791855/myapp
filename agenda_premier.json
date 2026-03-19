@@ -34,17 +34,6 @@
             "isHeader": false,
             "fecha": "21/03/2026",
             "hora": "16:00",
-            "local": "Manchester City",
-            "visitante": "Crystal Palace",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/03/2026",
-            "hora": "16:00",
             "local": "Fulham",
             "visitante": "Burnley",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
