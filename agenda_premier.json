@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Bournemouth",
-            "visitante": "Manchester Utd.",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "21/03/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/03/2026",
             "hora": "13:30",
             "local": "Brighton",
             "visitante": "Liverpool",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Fulham",
             "visitante": "Burnley",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Everton",
             "visitante": "Chelsea",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Leeds Utd",
             "visitante": "Brentford",
