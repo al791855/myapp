@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "27/03/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "27/03/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Córdoba",
             "visitante": "Mirandés",
