@@ -34,17 +34,6 @@
             "isHeader": false,
             "fecha": "11/04/2026",
             "hora": "16:00",
-            "local": "Nottingham Forest",
-            "visitante": "Aston Villa",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "11/04/2026",
-            "hora": "16:00",
             "local": "Burnley",
             "visitante": "Brighton",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
@@ -60,17 +49,6 @@
             "visitante": "Everton",
             "escudo1": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "11/04/2026",
-            "hora": "16:00",
-            "local": "Crystal Palace",
-            "visitante": "Newcastle",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
@@ -97,6 +75,28 @@
             "visitante": "Tottenham",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "12/04/2026",
+            "hora": "15:00",
+            "local": "Nottingham Forest",
+            "visitante": "Aston Villa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "12/04/2026",
+            "hora": "15:00",
+            "local": "Crystal Palace",
+            "visitante": "Newcastle",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
@@ -156,32 +156,10 @@
             "isHeader": false,
             "fecha": "18/04/2026",
             "hora": "16:00",
-            "local": "Aston Villa",
-            "visitante": "Sunderland",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/04/2026",
-            "hora": "16:00",
             "local": "Leeds Utd",
             "visitante": "Wolverhampton",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/04/2026",
-            "hora": "16:00",
-            "local": "Nottingham Forest",
-            "visitante": "Burnley",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
@@ -219,6 +197,28 @@
             "visitante": "Liverpool",
             "escudo1": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/04/2026",
+            "hora": "15:00",
+            "local": "Aston Villa",
+            "visitante": "Sunderland",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/04/2026",
+            "hora": "15:00",
+            "local": "Nottingham Forest",
+            "visitante": "Burnley",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
@@ -376,67 +376,27 @@
         },
         {
             "isHeader": true,
+            "titulo": "01/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "01/05/2026",
+            "hora": "21:00",
+            "local": "Leeds Utd",
+            "visitante": "Burnley",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": true,
             "titulo": "02/05/2026"
         },
         {
             "isHeader": false,
             "fecha": "02/05/2026",
-            "hora": "16:00",
-            "local": "Arsenal",
-            "visitante": "Fulham",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "02/05/2026",
-            "hora": "16:00",
-            "local": "Everton",
-            "visitante": "Manchester City",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "02/05/2026",
-            "hora": "16:00",
-            "local": "Newcastle",
-            "visitante": "Brighton",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "02/05/2026",
-            "hora": "16:00",
-            "local": "Manchester Utd.",
-            "visitante": "Liverpool",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "02/05/2026",
-            "hora": "16:00",
-            "local": "Chelsea",
-            "visitante": "Nottingham Forest",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "02/05/2026",
-            "hora": "16:00",
+            "hora": "13:30",
             "local": "Aston Villa",
             "visitante": "Tottenham",
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
@@ -448,10 +408,10 @@
             "isHeader": false,
             "fecha": "02/05/2026",
             "hora": "16:00",
-            "local": "Leeds Utd",
-            "visitante": "Burnley",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
+            "local": "Newcastle",
+            "visitante": "Brighton",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
@@ -485,6 +445,58 @@
             "visitante": "Sunderland",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "02/05/2026",
+            "hora": "18:30",
+            "local": "Arsenal",
+            "visitante": "Fulham",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": true,
+            "titulo": "03/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/05/2026",
+            "hora": "16:30",
+            "local": "Manchester Utd.",
+            "visitante": "Liverpool",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": true,
+            "titulo": "04/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/05/2026",
+            "hora": "16:00",
+            "local": "Chelsea",
+            "visitante": "Nottingham Forest",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
+            "liga": "Premier League",
+            "canal": "Sin emitir"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/05/2026",
+            "hora": "21:00",
+            "local": "Everton",
+            "visitante": "Manchester City",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
             "liga": "Premier League",
             "canal": "Sin emitir"
         },
