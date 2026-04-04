@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "04/04/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "04/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "14:00",
             "local": "Cádiz CF",
             "visitante": "Córdoba",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Albacete",
             "visitante": "Burgos CF",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Deportivo",
             "visitante": "Málaga",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Cultural Leonesa",
             "visitante": "Real Valladolid",
