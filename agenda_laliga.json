@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "14:00",
-            "local": "Real Sociedad",
-            "visitante": "Levante",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Mallorca",
-            "visitante": "Real Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ LALIGA 3 (M167 O123) / M+ Vamos 2 (51) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Real Betis",
-            "visitante": "Espanyol",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / M+ LALIGA 2 (M57 O112) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "FC Barcelona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / DAZN LaLiga 2 (M58 O114) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/04/2026",
-            "hora": "14:00",
             "local": "Getafe",
             "visitante": "Athletic Club",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "05/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Valencia CF",
             "visitante": "Celta",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "05/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Oviedo",
             "visitante": "Sevilla FC",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "05/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Alavés",
             "visitante": "Osasuna",
