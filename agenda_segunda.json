@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "AD Ceuta",
-            "visitante": "Real Sociedad B",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "11/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "11/04/2026",
             "hora": "16:15",
             "local": "Leganés",
             "visitante": "Albacete",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "11/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Burgos CF",
             "visitante": "Sporting Gijón",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "11/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Málaga",
             "visitante": "UD Las Palmas",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "11/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Córdoba",
             "visitante": "Real Zaragoza",
