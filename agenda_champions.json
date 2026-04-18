@@ -16,8 +16,12 @@
             "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115)"
         },
         {
+            "isHeader": true,
+            "titulo": "29/04/2026"
+        },
+        {
             "isHeader": false,
-            "fecha": "28/04/2026",
+            "fecha": "29/04/2026",
             "hora": "21:00",
             "local": "At. Madrid",
             "visitante": "Arsenal",
@@ -42,8 +46,12 @@
             "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115)"
         },
         {
+            "isHeader": true,
+            "titulo": "06/05/2026"
+        },
+        {
             "isHeader": false,
-            "fecha": "05/05/2026",
+            "fecha": "06/05/2026",
             "hora": "21:00",
             "local": "FC Bayern",
             "visitante": "PSG",
