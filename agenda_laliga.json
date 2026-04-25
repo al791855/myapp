@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "14:00",
-            "local": "Alavés",
-            "visitante": "Mallorca",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA 2 (M57 O112) / M+ LALIGA HDR 2 (M441 O122) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Getafe",
-            "visitante": "FC Barcelona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ LALIGA 3 (M167 O123) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Valencia CF",
-            "visitante": "Girona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA 2 (M57 O112) / M+ LALIGA HDR 2 (M441 O122) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "Athletic Club",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / DAZN LaLiga 2 (M58 O114) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "26/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/04/2026",
-            "hora": "14:00",
             "local": "Rayo Vallecano",
             "visitante": "Real Sociedad",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Real Oviedo",
             "visitante": "Elche",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Osasuna",
             "visitante": "Sevilla FC",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/04/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Villarreal",
             "visitante": "Celta",
