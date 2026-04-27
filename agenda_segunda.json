@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Cádiz CF",
-            "visitante": "UD Las Palmas",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / CayoTV YouTube (ver) / Canal Sur / GOL (Síguelo en directo) / TV Canaria / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
             "titulo": "01/05/2026"
         },
         {
