@@ -605,23 +605,23 @@
             "isHeader": false,
             "fecha": "03/12/2025",
             "hora": "21:00",
-            "local": "CD Cieza",
-            "visitante": "Levante",
+            "local": "CA Antoniano",
+            "visitante": "Villarreal",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 5 (M171 O418)"
+            "canal": "M+ LALIGA (M54 O110) / LaLiga TV M4"
         },
         {
             "isHeader": false,
             "fecha": "03/12/2025",
             "hora": "21:00",
-            "local": "CD Quintanar del Rey",
-            "visitante": "Elche",
+            "local": "Torrent CF",
+            "visitante": "Real Betis",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 4 (M168 O417)"
+            "canal": "Teledeporte / RTVE Play / Esport3 (Cataluña)"
         },
         {
             "isHeader": false,
