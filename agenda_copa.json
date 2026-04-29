@@ -605,34 +605,34 @@
             "isHeader": false,
             "fecha": "03/12/2025",
             "hora": "21:00",
-            "local": "CA Antoniano",
-            "visitante": "Villarreal",
+            "local": "Ourense CF",
+            "visitante": "Girona",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / LaLiga TV M4"
+            "canal": "M+ LALIGA 3 (M167 O123) / LaLiga TV M3"
         },
         {
             "isHeader": false,
             "fecha": "03/12/2025",
             "hora": "21:00",
-            "local": "Torrent CF",
-            "visitante": "Real Betis",
+            "local": "CD Cieza",
+            "visitante": "Levante",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "Teledeporte / RTVE Play / Esport3 (Cataluña)"
+            "canal": "M+ LALIGA 5 (M171 O418)"
         },
         {
             "isHeader": false,
             "fecha": "03/12/2025",
             "hora": "21:00",
-            "local": "Reus FC Reddis",
-            "visitante": "Real Sociedad",
+            "local": "CD Quintanar del Rey",
+            "visitante": "Elche",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 2 (M57 O112) / LaLiga TV M2"
+            "canal": "M+ LALIGA 4 (M168 O417)"
         }
     ]
 }
