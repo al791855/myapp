@@ -7,43 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Cultural Leonesa",
-            "visitante": "Cádiz CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "CD Castellón",
-            "visitante": "Córdoba",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Eibar",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "03/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/05/2026",
             "hora": "14:00",
             "local": "Racing Santander",
             "visitante": "Huesca",
@@ -54,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Sporting Gijón",
             "visitante": "AD Ceuta",
@@ -65,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Sociedad B",
             "visitante": "Burgos CF",
@@ -76,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "03/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "UD Las Palmas",
             "visitante": "Real Valladolid",
