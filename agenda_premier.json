@@ -7,43 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Bournemouth",
-            "visitante": "Crystal Palace",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M72) / DAZN 2 Bar (M149) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:30",
-            "local": "Manchester Utd.",
-            "visitante": "Liverpool",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-            "liga": "Premier League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (305) / DAZN 1 (M71) / DAZN 1 Bar (M148) / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "Aston Villa",
-            "visitante": "Tottenham",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "04/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "04/05/2026",
             "hora": "16:00",
             "local": "Chelsea",
             "visitante": "Nottingham Forest",
@@ -54,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Everton",
             "visitante": "Manchester City",
