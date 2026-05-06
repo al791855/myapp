@@ -2,30 +2,15 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "FC Bayern",
-            "visitante": "PSG",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
             "titulo": "30/05/2026"
         },
         {
             "isHeader": false,
             "fecha": "30/05/2026",
             "hora": "18:00",
-            "local": "TBD",
+            "local": "PSG",
             "visitante": "Arsenal",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20181007102616-no-escudo.webp",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
             "liga": "Champions League",
             "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / La 1 TVE / RTVE Play / LaLiga TV Bar"
