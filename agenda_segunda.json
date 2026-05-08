@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Cádiz CF",
-            "visitante": "Deportivo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "09/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "09/05/2026",
             "hora": "14:00",
             "local": "AD Ceuta",
             "visitante": "CD Castellón",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "09/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Albacete",
             "visitante": "Cultural Leonesa",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "09/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Burgos CF",
             "visitante": "UD Almería",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "09/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Valladolid",
             "visitante": "Real Zaragoza",
@@ -65,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "09/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Málaga",
             "visitante": "Sporting Gijón",
