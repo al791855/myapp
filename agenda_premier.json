@@ -7,65 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "13:30",
-            "local": "Liverpool",
-            "visitante": "Chelsea",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:00",
-            "local": "Sunderland",
-            "visitante": "Manchester Utd.",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:00",
-            "local": "Fulham",
-            "visitante": "Bournemouth",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M72) / DAZN 2 Bar (M149)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:00",
-            "local": "Brighton",
-            "visitante": "Wolverhampton",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 3 (M196)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Manchester City",
-            "visitante": "Brentford",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M71) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "10/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "10/05/2026",
             "hora": "15:00",
             "local": "Nottingham Forest",
             "visitante": "Newcastle",
@@ -76,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "10/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "15:00",
             "local": "Burnley",
             "visitante": "Aston Villa",
@@ -87,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "10/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "15:00",
             "local": "Crystal Palace",
             "visitante": "Everton",
@@ -98,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "10/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "17:30",
             "local": "West Ham",
             "visitante": "Arsenal",
