@@ -159,17 +159,6 @@
             "isHeader": false,
             "fecha": "17/05/2026",
             "hora": "19:00",
-            "local": "FC Barcelona",
-            "visitante": "Real Betis",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV M3"
-        },
-        {
-            "isHeader": false,
-            "fecha": "17/05/2026",
-            "hora": "19:00",
             "local": "Osasuna",
             "visitante": "Espanyol",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
@@ -198,6 +187,17 @@
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
             "liga": "La Liga EA Sports",
             "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / Teledeporte / RTVE Play"
+        },
+        {
+            "isHeader": false,
+            "fecha": "17/05/2026",
+            "hora": "21:15",
+            "local": "FC Barcelona",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV M3"
         },
         {
             "isHeader": true,
