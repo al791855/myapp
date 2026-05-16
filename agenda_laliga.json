@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "17/05/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Rayo Vallecano",
             "visitante": "Villarreal",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Levante",
             "visitante": "Mallorca",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Real Sociedad",
             "visitante": "Valencia CF",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Sevilla FC",
             "visitante": "Real Madrid",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Elche",
             "visitante": "Getafe",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "At. Madrid",
             "visitante": "Girona",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Osasuna",
             "visitante": "Espanyol",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Real Oviedo",
             "visitante": "Alavés",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Athletic Club",
             "visitante": "Celta",
@@ -105,7 +105,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:15",
             "local": "FC Barcelona",
             "visitante": "Real Betis",

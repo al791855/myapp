@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "17/05/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "13:30",
             "local": "Manchester Utd.",
             "visitante": "Nottingham Forest",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Everton",
             "visitante": "Sunderland",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Leeds Utd",
             "visitante": "Brighton",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Brentford",
             "visitante": "Crystal Palace",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Wolverhampton",
             "visitante": "Fulham",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "17/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Newcastle",
             "visitante": "West Ham",
