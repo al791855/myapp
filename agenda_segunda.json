@@ -22,6 +22,28 @@
         {
             "isHeader": false,
             "fecha": "24/05/2026",
+            "hora": "16:15",
+            "local": "Albacete",
+            "visitante": "Real Sociedad B",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/05/2026",
+            "hora": "16:15",
+            "local": "FC Andorra",
+            "visitante": "AD Ceuta",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/05/2026",
             "hora": "18:30",
             "local": "Real Valladolid",
             "visitante": "Deportivo",
@@ -100,17 +122,6 @@
             "isHeader": false,
             "fecha": "24/05/2026",
             "hora": "18:30",
-            "local": "Albacete",
-            "visitante": "Real Sociedad B",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/05/2026",
-            "hora": "18:30",
             "local": "Cádiz CF",
             "visitante": "Leganés",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
@@ -126,17 +137,6 @@
             "visitante": "Burgos CF",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/05/2026",
-            "hora": "18:30",
-            "local": "FC Andorra",
-            "visitante": "AD Ceuta",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
