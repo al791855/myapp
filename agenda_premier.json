@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Arsenal",
-            "visitante": "Burnley",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "19/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/05/2026",
             "hora": "20:30",
             "local": "Bournemouth",
             "visitante": "Manchester City",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "19/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:15",
             "local": "Chelsea",
             "visitante": "Tottenham",
