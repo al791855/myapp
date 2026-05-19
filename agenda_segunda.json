@@ -127,12 +127,38 @@
         },
         {
             "isHeader": true,
+            "titulo": "30/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "30/05/2026",
+            "hora": "16:15",
+            "local": "AD Ceuta",
+            "visitante": "Albacete",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "30/05/2026",
+            "hora": "21:00",
+            "local": "Granada CF",
+            "visitante": "Sporting Gijón",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": true,
             "titulo": "31/05/2026"
         },
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Deportivo",
             "visitante": "UD Las Palmas",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
@@ -143,7 +169,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "UD Almería",
             "visitante": "Real Valladolid",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
@@ -154,7 +180,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Córdoba",
             "visitante": "Huesca",
             "escudo1": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
@@ -165,18 +191,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
-            "local": "Granada CF",
-            "visitante": "Sporting Gijón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Real Zaragoza",
             "visitante": "Málaga",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
@@ -187,7 +202,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Racing Santander",
             "visitante": "Cádiz CF",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
@@ -198,7 +213,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Leganés",
             "visitante": "Mirandés",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
@@ -209,7 +224,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Real Sociedad B",
             "visitante": "Cultural Leonesa",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
@@ -220,7 +235,7 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "CD Castellón",
             "visitante": "Eibar",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
@@ -231,22 +246,11 @@
         {
             "isHeader": false,
             "fecha": "31/05/2026",
-            "hora": "18:00",
+            "hora": "18:30",
             "local": "Burgos CF",
             "visitante": "FC Andorra",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "31/05/2026",
-            "hora": "18:00",
-            "local": "AD Ceuta",
-            "visitante": "Albacete",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         }
