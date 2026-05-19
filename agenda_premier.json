@@ -2,32 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Bournemouth",
-            "visitante": "Manchester City",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
-            "liga": "Premier League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / DAZN 1 (M72) / DAZN 1 Bar (M148) / M+ #Vamos Bar 2 (305) / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:15",
-            "local": "Chelsea",
-            "visitante": "Tottenham",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M73) / DAZN 2 Bar (M149)"
-        },
-        {
-            "isHeader": true,
             "titulo": "24/05/2026"
         },
         {
