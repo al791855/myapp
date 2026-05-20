@@ -13,7 +13,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -57,7 +57,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 4 (M197)"
         },
         {
             "isHeader": false,
@@ -79,7 +79,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 3 (M196)"
         },
         {
             "isHeader": false,
@@ -112,7 +112,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
             "liga": "Premier League",
-            "canal": "DAZN 2 Bar (M149)"
+            "canal": "DAZN 2 (M73)"
         }
     ]
 }
