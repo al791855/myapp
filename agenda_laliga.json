@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "23/05/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Celta",
             "visitante": "Sevilla FC",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Betis",
             "visitante": "Levante",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Espanyol",
             "visitante": "Real Sociedad",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Valencia CF",
             "visitante": "FC Barcelona",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Getafe",
             "visitante": "Osasuna",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Mallorca",
             "visitante": "Real Oviedo",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Girona",
             "visitante": "Elche",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Madrid",
             "visitante": "Athletic Club",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "23/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Alavés",
             "visitante": "Rayo Vallecano",
