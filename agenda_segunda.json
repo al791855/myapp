@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "24/05/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Albacete",
             "visitante": "Real Sociedad B",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "FC Andorra",
             "visitante": "AD Ceuta",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Real Valladolid",
             "visitante": "Deportivo",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Eibar",
             "visitante": "Córdoba",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Málaga",
             "visitante": "Racing Santander",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Sporting Gijón",
             "visitante": "UD Almería",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Huesca",
             "visitante": "CD Castellón",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "UD Las Palmas",
             "visitante": "Real Zaragoza",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Mirandés",
             "visitante": "Granada CF",
@@ -105,7 +105,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Cádiz CF",
             "visitante": "Leganés",
@@ -116,7 +116,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/05/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Cultural Leonesa",
             "visitante": "Burgos CF",
