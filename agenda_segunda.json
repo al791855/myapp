@@ -89,6 +89,21 @@
             "escudo2": "",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "30/06/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "30/06/2026",
+            "hora": "19:00",
+            "local": "Local",
+            "visitante": "Visitante",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "LaLiga Hypermotion",
+            "canal": "Canal por confirmar"
         }
     ]
 }
