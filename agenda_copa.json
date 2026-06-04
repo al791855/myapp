@@ -596,43 +596,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "M+ LALIGA (M54 O110) / LaLiga TV M3"
-        },
-        {
-            "isHeader": true,
-            "titulo": "03/12/2025"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/12/2025",
-            "hora": "21:00",
-            "local": "Pontevedra",
-            "visitante": "Eibar",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "TVG2 (Galicia)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/12/2025",
-            "hora": "21:00",
-            "local": "CD Cieza",
-            "visitante": "Levante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 5 (M169 O418)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/12/2025",
-            "hora": "21:00",
-            "local": "CD Quintanar del Rey",
-            "visitante": "Elche",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 4 (M168 O417)"
         }
     ]
 }
