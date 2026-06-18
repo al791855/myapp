@@ -290,43 +290,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "M+ LALIGA (M54 O110) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "18/12/2025"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/12/2025",
-            "hora": "19:00",
-            "local": "Ourense CF",
-            "visitante": "Athletic Club",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/12/2025",
-            "hora": "19:00",
-            "local": "Burgos CF",
-            "visitante": "Getafe",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 2 (M57 O112) / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/12/2025",
-            "hora": "21:00",
-            "local": "Real Murcia",
-            "visitante": "Real Betis",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 3 (M167 O123) / LaLiga TV M3"
         }
     ]
 }
