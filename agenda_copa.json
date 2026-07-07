@@ -260,21 +260,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "M+ LALIGA 3 (M167 O123)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "07/01/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/01/2026",
-            "hora": "13:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "RFEF.es / Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Teledeporte / RTVE Play / RFEF TV YouTube"
         }
     ]
 }
