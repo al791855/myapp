@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "17:00",
-            "local": "FC Kairat",
-            "visitante": "FK Sutjeska Nikšic",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210627111925-fc-kairat.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190118093049-fk-sutjeska-niksic.webp",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
             "titulo": "14/07/2026"
         },
         {
