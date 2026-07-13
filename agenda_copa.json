@@ -223,43 +223,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "La 1 TVE / RTVE Play / Esport3 (Cataluña)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "13/01/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "13/01/2026",
-            "hora": "21:00",
-            "local": "Deportivo",
-            "visitante": "At. Madrid",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "13/01/2026",
-            "hora": "21:00",
-            "local": "Real Sociedad",
-            "visitante": "Osasuna",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 2 (M57 O112)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "13/01/2026",
-            "hora": "21:00",
-            "local": "Cultural Leonesa",
-            "visitante": "Athletic Club",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 3 (M167 O123)"
         }
     ]
 }
