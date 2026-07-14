@@ -2,95 +2,33 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "16/08/2026"
+            "titulo": "15/08/2026"
         },
         {
             "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Deportivo",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "fecha": "15/08/2026",
+            "hora": "19:30",
+            "local": "Alavés",
+            "visitante": "Getafe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Celta",
-            "visitante": "Osasuna",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
+            "fecha": "15/08/2026",
+            "hora": "21:30",
             "local": "Sevilla FC",
             "visitante": "Rayo Vallecano",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
         },
         {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Espanyol",
-            "visitante": "Levante",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Valencia CF",
-            "visitante": "Real Betis",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "At. Madrid",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "FC Barcelona",
-            "visitante": "Athletic Club",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Real Madrid",
-            "visitante": "Real Sociedad",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "isHeader": true,
+            "titulo": "16/08/2026"
         },
         {
             "isHeader": false,
@@ -101,18 +39,126 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
             "fecha": "16/08/2026",
-            "hora": "17:00",
-            "local": "Alavés",
-            "visitante": "Getafe",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
+            "hora": "19:00",
+            "local": "Espanyol",
+            "visitante": "Levante",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "16/08/2026",
+            "hora": "21:30",
+            "local": "Celta",
+            "visitante": "Osasuna",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "17/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "17/08/2026",
+            "hora": "21:00",
+            "local": "Deportivo",
+            "visitante": "Elche",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "19/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Málaga",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "20/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/08/2026",
+            "hora": "21:00",
+            "local": "Rayo Vallecano",
+            "visitante": "Alavés",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "21/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/08/2026",
+            "hora": "21:00",
+            "local": "Real Betis",
+            "visitante": "Real Sociedad",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "22/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "22/08/2026",
+            "hora": "17:00",
+            "local": "Athletic Club",
+            "visitante": "Sevilla FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "22/08/2026",
+            "hora": "19:30",
+            "local": "Valencia CF",
+            "visitante": "Celta",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "22/08/2026",
+            "hora": "21:30",
+            "local": "Espanyol",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": true,
@@ -122,192 +168,172 @@
             "isHeader": false,
             "fecha": "23/08/2026",
             "hora": "17:00",
-            "local": "Real Betis",
-            "visitante": "Real Sociedad",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Málaga",
-            "visitante": "Deportivo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Rayo Vallecano",
-            "visitante": "Alavés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Espanyol",
-            "visitante": "Real Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Valencia CF",
-            "visitante": "Celta",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Getafe",
-            "visitante": "Racing Santander",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Elche",
-            "visitante": "FC Barcelona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
             "local": "At. Madrid",
             "visitante": "Villarreal",
             "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
             "fecha": "23/08/2026",
-            "hora": "17:00",
+            "hora": "19:30",
+            "local": "Getafe",
+            "visitante": "Racing Santander",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "23/08/2026",
+            "hora": "21:30",
+            "local": "Elche",
+            "visitante": "FC Barcelona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "24/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/08/2026",
+            "hora": "19:30",
             "local": "Osasuna",
             "visitante": "Levante",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
-            "fecha": "23/08/2026",
-            "hora": "17:00",
-            "local": "Athletic Club",
-            "visitante": "Sevilla FC",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+            "fecha": "24/08/2026",
+            "hora": "21:30",
+            "local": "Málaga",
+            "visitante": "Deportivo",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": true,
-            "titulo": "30/08/2026"
+            "titulo": "25/08/2026"
         },
         {
             "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "Deportivo",
-            "visitante": "Valencia CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+            "fecha": "25/08/2026",
+            "hora": "21:00",
+            "local": "Valencia CF",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "26/08/2026"
         },
         {
             "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "Celta",
+            "fecha": "26/08/2026",
+            "hora": "21:00",
+            "local": "Real Madrid",
+            "visitante": "Real Sociedad",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "27/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/08/2026",
+            "hora": "21:00",
+            "local": "FC Barcelona",
             "visitante": "Athletic Club",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "28/08/2026"
         },
         {
             "isHeader": false,
-            "fecha": "30/08/2026",
+            "fecha": "28/08/2026",
+            "hora": "19:00",
+            "local": "Racing Santander",
+            "visitante": "Elche",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/08/2026",
+            "hora": "21:30",
+            "local": "Alavés",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "29/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "29/08/2026",
             "hora": "17:00",
             "local": "Levante",
             "visitante": "Real Betis",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
+            "fecha": "29/08/2026",
+            "hora": "19:00",
             "local": "Real Sociedad",
             "visitante": "Espanyol",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
+            "fecha": "29/08/2026",
+            "hora": "21:30",
             "local": "Sevilla FC",
             "visitante": "At. Madrid",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
         },
         {
-            "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "FC Barcelona",
-            "visitante": "Rayo Vallecano",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "Osasuna",
-            "visitante": "Getafe",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "isHeader": true,
+            "titulo": "30/08/2026"
         },
         {
             "isHeader": false,
@@ -318,29 +344,55 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
             "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
             "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "Racing Santander",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+            "hora": "19:30",
+            "local": "Deportivo",
+            "visitante": "Valencia CF",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": false,
             "fecha": "30/08/2026",
-            "hora": "17:00",
-            "local": "Alavés",
-            "visitante": "Villarreal",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "hora": "21:30",
+            "local": "Celta",
+            "visitante": "Athletic Club",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
             "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113)"
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "31/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "31/08/2026",
+            "hora": "19:30",
+            "local": "Osasuna",
+            "visitante": "Getafe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
+            "liga": "La Liga EA Sports",
+            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "31/08/2026",
+            "hora": "21:30",
+            "local": "FC Barcelona",
+            "visitante": "Rayo Vallecano",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
+            "liga": "La Liga EA Sports",
+            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
         },
         {
             "isHeader": true,
