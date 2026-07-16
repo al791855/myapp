@@ -1,3 +1,19 @@
 {
-    "items": []
+    "items": [
+        {
+            "isHeader": true,
+            "titulo": "03/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/08/2026",
+            "hora": "12:00",
+            "local": "Local",
+            "visitante": "Visitante",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "UEFA TV"
+        }
+    ]
 }

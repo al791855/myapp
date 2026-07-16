@@ -1,3 +1,165 @@
 {
-    "items": []
+    "items": [
+        {
+            "isHeader": true,
+            "titulo": "18/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/04/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Real Sociedad",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Ibai YouTube / La 1 TVE / RTVE Play / TV3 (Cataluña) / ETB1 (País Vasco) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "04/03/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/03/2026",
+            "hora": "21:00",
+            "local": "Real Sociedad",
+            "visitante": "Athletic Club",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Orange Fútbol 1 (107) / La 1 TVE / RTVE Play / ETB1 (País Vasco) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "03/03/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/03/2026",
+            "hora": "21:00",
+            "local": "FC Barcelona",
+            "visitante": "At. Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Orange Fútbol 1 (107) / La 1 TVE / RTVE Play / TV3 (Cataluña) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "12/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "12/02/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "FC Barcelona",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Orange Fútbol 1 (107) / La 1 TVE / RTVE Play / TV3 (Cataluña) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "11/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "11/02/2026",
+            "hora": "21:00",
+            "local": "Athletic Club",
+            "visitante": "Real Sociedad",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Orange Fútbol 1 (107) / La 1 TVE / RTVE Play / ETB1 (País Vasco) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "06/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "06/02/2026",
+            "hora": "13:00",
+            "local": "Local",
+            "visitante": "Visitante",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "RFEF.es / Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Teledeporte / RTVE Play / RFEF TV YouTube"
+        },
+        {
+            "isHeader": true,
+            "titulo": "05/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "05/02/2026",
+            "hora": "21:00",
+            "local": "Real Betis",
+            "visitante": "At. Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "M+ LALIGA (M54 O110) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "04/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/02/2026",
+            "hora": "21:00",
+            "local": "Valencia CF",
+            "visitante": "Athletic Club",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "M+ LALIGA (M54 O110) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/02/2026",
+            "hora": "21:00",
+            "local": "Alavés",
+            "visitante": "Real Sociedad",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "M+ LALIGA 2 (M57 O112) / LaLiga TV M2"
+        },
+        {
+            "isHeader": true,
+            "titulo": "03/02/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/02/2026",
+            "hora": "21:00",
+            "local": "Albacete",
+            "visitante": "FC Barcelona",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "La 1 TVE / RTVE Play / TV3 (Cataluña)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "19/01/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2026",
+            "hora": "13:00",
+            "local": "Local",
+            "visitante": "Visitante",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Copa del Rey",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / RFEF.es / Teledeporte / RTVE Play / RFEF TV YouTube"
+        }
+    ]
 }
