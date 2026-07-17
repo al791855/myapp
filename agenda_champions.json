@@ -2,6 +2,32 @@
     "items": [
         {
             "isHeader": true,
+            "titulo": "21/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "19:00",
+            "local": "AGF Aarhus",
+            "visitante": "Lech Poznan",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200611221823-aarhus-gf.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150911103123-lech-poznan.webp",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "20:00",
+            "local": "FC Thun",
+            "visitante": "GNK Dinamo Zagreb",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130814024333-fc-thun.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.webp",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
             "titulo": "03/08/2026"
         },
         {
