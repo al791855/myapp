@@ -145,21 +145,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "La 1 TVE / RTVE Play / TV3 (Cataluña)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "19/01/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/01/2026",
-            "hora": "13:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / RFEF.es / Teledeporte / RTVE Play / RFEF TV YouTube"
         }
     ]
 }
