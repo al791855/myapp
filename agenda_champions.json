@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "21/07/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "21/07/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:00",
             "local": "Mjällby AIF",
             "visitante": "Lincoln Red Imps",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/07/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "AGF Aarhus",
             "visitante": "Lech Poznan",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/07/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "FC Thun",
             "visitante": "GNK Dinamo Zagreb",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "21/07/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:45",
             "local": "KÍ Klaksvík",
             "visitante": "Kauno Žalgiris",
