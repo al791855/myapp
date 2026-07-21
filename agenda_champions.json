@@ -2,54 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:00",
-            "local": "Mjällby AIF",
-            "visitante": "Lincoln Red Imps",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200619090721-mjallby-aif.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160708011742-lincoln-red-imps.webp",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:00",
-            "local": "AGF Aarhus",
-            "visitante": "Lech Poznan",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200611221823-aarhus-gf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20150911103123-lech-poznan.webp",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "FC Thun",
-            "visitante": "GNK Dinamo Zagreb",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130814024333-fc-thun.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.webp",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:45",
-            "local": "KÍ Klaksvík",
-            "visitante": "Kauno Žalgiris",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200826132639-klaksvikar-itrottarfelag.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211025100120-kauno-zalgiris-fs.webp",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
             "titulo": "28/07/2026"
         },
         {
