@@ -130,21 +130,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "M+ LALIGA 2 (M57 O112) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "03/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/02/2026",
-            "hora": "21:00",
-            "local": "Albacete",
-            "visitante": "FC Barcelona",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "La 1 TVE / RTVE Play / TV3 (Cataluña)"
         }
     ]
 }
