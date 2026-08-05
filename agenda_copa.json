@@ -89,21 +89,6 @@
             "escudo2": "",
             "liga": "Copa del Rey",
             "canal": "RFEF.es / Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Teledeporte / RTVE Play / RFEF TV YouTube"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/02/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/02/2026",
-            "hora": "21:00",
-            "local": "Real Betis",
-            "visitante": "At. Madrid",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / LaLiga TV Bar"
         }
     ]
 }
