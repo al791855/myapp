@@ -2,6 +2,32 @@
     "items": [
         {
             "isHeader": true,
+            "titulo": "18/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
+            "local": "GNK Dinamo Zagreb",
+            "visitante": "Viking FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
+            "local": "Levski Sofia",
+            "visitante": "AEK FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230821112229-pfc-levski-sofia.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": true,
             "titulo": "27/08/2026"
         },
         {
