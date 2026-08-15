@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Real Sociedad B",
-            "visitante": "CD Castellón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "15/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "15/08/2026",
             "hora": "17:00",
             "local": "FC Andorra",
             "visitante": "AD Ceuta",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "15/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Real Oviedo",
             "visitante": "Granada CF",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "15/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Cádiz CF",
             "visitante": "Celta B",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "15/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:30",
             "local": "Mallorca",
             "visitante": "Real Valladolid",
