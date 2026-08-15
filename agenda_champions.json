@@ -8,6 +8,17 @@
             "isHeader": false,
             "fecha": "18/08/2026",
             "hora": "21:00",
+            "local": "Fenerbahçe",
+            "visitante": "O. Lyonnais",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104814_lyon.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
             "local": "GNK Dinamo Zagreb",
             "visitante": "Viking FK",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.webp",
@@ -25,6 +36,54 @@
             "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
             "liga": "Champions League",
             "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "19/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "NEC Nijmegen",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035951_nec-nimega.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Celtic FC",
+            "visitante": "LASK Linz",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221103625_celtic-glasgow.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Slovan Bratislava",
+            "visitante": "NK Celje",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181008-nk-celje.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Hapoel Beer Sheva",
+            "visitante": "Sabah FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140722083812-hapolel-beer-sheva.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 4 (M180 O119)"
         },
         {
             "isHeader": true,
