@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Deportivo",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
             "titulo": "19/08/2026"
         },
         {
