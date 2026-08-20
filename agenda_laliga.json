@@ -8,21 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "20/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "20/08/2026",
-            "hora": "21:00",
             "local": "Rayo Vallecano",
             "visitante": "Alavés",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
