@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Córdoba",
-            "visitante": "Girona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "22/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "22/08/2026",
             "hora": "17:00",
             "local": "Real Oviedo",
             "visitante": "Leganés",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Albacete",
             "visitante": "Real Sociedad B",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "AD Ceuta",
             "visitante": "UD Las Palmas",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:30",
             "local": "Eldense",
             "visitante": "Cádiz CF",

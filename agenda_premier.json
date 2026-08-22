@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Arsenal",
-            "visitante": "Coventry City",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20131008053036-coventry-city.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M72)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "22/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "22/08/2026",
             "hora": "13:30",
             "local": "Hull City",
             "visitante": "Manchester Utd.",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Everton",
             "visitante": "Crystal Palace",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Nottingham Forest",
             "visitante": "Leeds Utd",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Ipswich Town",
             "visitante": "Sunderland",
@@ -65,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "22/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Brentford",
             "visitante": "Tottenham",
