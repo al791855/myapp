@@ -13,7 +13,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
             "liga": "Premier League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (308) / DAZN 1 Bar (M148) / M+ Liga de Campeones (M60 O115)"
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ #Vamos Bar 2 (308) / DAZN 1 (M72) / DAZN 1 Bar (M148) / M+ Liga de Campeones (M60 O115)"
         },
         {
             "isHeader": true,
@@ -28,7 +28,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -39,7 +39,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -50,7 +50,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20131008053036-coventry-city.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130410021935_hull-city.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 2 (M73) / DAZN 2 Bar (M149)"
         },
         {
             "isHeader": false,
@@ -61,7 +61,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
@@ -76,7 +76,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 2 (M73) / DAZN 2 Bar (M149)"
         },
         {
             "isHeader": false,
@@ -87,7 +87,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": false,
@@ -98,7 +98,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 3 (M196)"
         },
         {
             "isHeader": false,
@@ -109,7 +109,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp",
             "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
@@ -124,7 +124,7 @@
             "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
             "liga": "Premier League",
-            "canal": "Sin emitir"
+            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
         },
         {
             "isHeader": true,
