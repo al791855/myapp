@@ -7,43 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "18:45",
-            "local": "Sabah FK",
-            "visitante": "Hapoel Beer Sheva",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20140722083812-hapolel-beer-sheva.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "LASK Linz",
-            "visitante": "Celtic FC",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121221103625_celtic-glasgow.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Bodø/Glimt",
-            "visitante": "NEC Nijmegen",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035951_nec-nimega.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "26/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/08/2026",
             "hora": "21:00",
             "local": "O. Lyonnais",
             "visitante": "Fenerbahçe",
@@ -54,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "AEK FC",
             "visitante": "Levski Sofia",
@@ -65,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Viking FK",
             "visitante": "GNK Dinamo Zagreb",
@@ -76,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "26/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "NK Celje",
             "visitante": "Slovan Bratislava",
