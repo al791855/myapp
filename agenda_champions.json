@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
+            "titulo": "27/08/2026"
         },
         {
             "isHeader": false,
-            "fecha": "Próximos Partidos",
+            "fecha": "27/08/2026",
             "hora": "18:00",
             "local": "Local",
             "visitante": "Visitante",
@@ -14,6 +14,641 @@
             "escudo2": "",
             "liga": "Champions League",
             "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "26/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "26/08/2026",
+            "hora": "21:00",
+            "local": "O. Lyonnais",
+            "visitante": "Fenerbahçe",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "26/08/2026",
+            "hora": "21:00",
+            "local": "AEK FC",
+            "visitante": "Levski Sofia",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "26/08/2026",
+            "hora": "21:00",
+            "local": "Viking FK",
+            "visitante": "GNK Dinamo Zagreb",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "26/08/2026",
+            "hora": "21:00",
+            "local": "NK Celje",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 4 (M180 O119)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "25/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/08/2026",
+            "hora": "18:45",
+            "local": "Sabah FK",
+            "visitante": "Hapoel Beer Sheva",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/08/2026",
+            "hora": "21:00",
+            "local": "LASK Linz",
+            "visitante": "Celtic FC",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/08/2026",
+            "hora": "21:00",
+            "local": "Bodø/Glimt",
+            "visitante": "NEC Nijmegen",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "19/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "NEC Nijmegen",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Celtic FC",
+            "visitante": "LASK Linz",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Slovan Bratislava",
+            "visitante": "NK Celje",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/08/2026",
+            "hora": "21:00",
+            "local": "Hapoel Beer Sheva",
+            "visitante": "Sabah FK",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 4 (M180 O119)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "18/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
+            "local": "Fenerbahçe",
+            "visitante": "O. Lyonnais",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
+            "local": "GNK Dinamo Zagreb",
+            "visitante": "Viking FK",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/08/2026",
+            "hora": "21:00",
+            "local": "Levski Sofia",
+            "visitante": "AEK FC",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "11/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "11/08/2026",
+            "hora": "20:00",
+            "local": "Crvena Zvezda",
+            "visitante": "Hapoel Beer Sheva",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "05/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "05/08/2026",
+            "hora": "18:30",
+            "local": "AGF Aarhus",
+            "visitante": "Sabah FK",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "04/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/08/2026",
+            "hora": "18:00",
+            "local": "Mjällby AIF",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/08/2026",
+            "hora": "19:30",
+            "local": "Hapoel Beer Sheva",
+            "visitante": "Crvena Zvezda",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "03/08/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/08/2026",
+            "hora": "12:00",
+            "local": "Local",
+            "visitante": "Visitante",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "UEFA TV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "29/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "29/07/2026",
+            "hora": "20:00",
+            "local": "Górnik Zabrze",
+            "visitante": "Fenerbahçe",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "28/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/07/2026",
+            "hora": "21:00",
+            "local": "Shamrock Rovers",
+            "visitante": "FC Ararat-Armenia",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "21/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "18:00",
+            "local": "Mjällby AIF",
+            "visitante": "Lincoln Red Imps",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "19:00",
+            "local": "AGF Aarhus",
+            "visitante": "Lech Poznan",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "20:00",
+            "local": "FC Thun",
+            "visitante": "GNK Dinamo Zagreb",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/07/2026",
+            "hora": "20:45",
+            "local": "KÍ Klaksvík",
+            "visitante": "Kauno Žalgiris",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "14/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/07/2026",
+            "hora": "18:00",
+            "local": "Inter Club d'Escaldes",
+            "visitante": "Lincoln Red Imps",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/07/2026",
+            "hora": "19:00",
+            "local": "Riga FC",
+            "visitante": "FC Ararat-Armenia",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/07/2026",
+            "hora": "21:00",
+            "local": "Shamrock Rovers",
+            "visitante": "Floriana FC",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "08/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/07/2026",
+            "hora": "17:00",
+            "local": "FC Kairat",
+            "visitante": "FK Sutjeska Nikšic",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "07/07/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/07/2026",
+            "hora": "18:00",
+            "local": "FC Ararat-Armenia",
+            "visitante": "Riga FC",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/07/2026",
+            "hora": "19:30",
+            "local": "Floriana FC",
+            "visitante": "Shamrock Rovers",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/07/2026",
+            "hora": "20:30",
+            "local": "Borac Banja Luka",
+            "visitante": "Levski Sofia",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/07/2026",
+            "hora": "20:45",
+            "local": "KÍ Klaksvík",
+            "visitante": "FC Atert Bissen",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "OneFootball PPV"
+        },
+        {
+            "isHeader": true,
+            "titulo": "30/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "30/05/2026",
+            "hora": "18:00",
+            "local": "PSG",
+            "visitante": "Arsenal",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / La 1 TVE / RTVE Play / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "06/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "06/05/2026",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "PSG",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "05/05/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "05/05/2026",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "At. Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "29/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "29/04/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Arsenal",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "28/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/04/2026",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "FC Bayern",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "15/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "15/04/2026",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "Sporting CP",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "15/04/2026",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "Real Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "14/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/04/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "FC Barcelona",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/04/2026",
+            "hora": "21:00",
+            "local": "Liverpool",
+            "visitante": "PSG",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "08/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/04/2026",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "Liverpool",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/04/2026",
+            "hora": "21:00",
+            "local": "FC Barcelona",
+            "visitante": "At. Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "07/04/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/04/2026",
+            "hora": "21:00",
+            "local": "Real Madrid",
+            "visitante": "FC Bayern",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "07/04/2026",
+            "hora": "21:00",
+            "local": "Sporting CP",
+            "visitante": "Arsenal",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+        },
+        {
+            "isHeader": true,
+            "titulo": "18/03/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/03/2026",
+            "hora": "21:00",
+            "local": "Tottenham",
+            "visitante": "At. Madrid",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119) / LaLiga TV Bar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/03/2026",
+            "hora": "21:00",
+            "local": "Liverpool",
+            "visitante": "Galatasaray",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/03/2026",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "Atalanta",
+            "escudo1": "",
+            "escudo2": "",
+            "liga": "Champions League",
+            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 5 (M181 O433)"
         }
     ]
 }
