@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "CD Tenerife",
-            "visitante": "Sporting Gijón",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
-            "titulo": "29/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "29/08/2026",
             "hora": "17:00",
             "local": "Sabadell",
             "visitante": "UD Almería",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Leganés",
             "visitante": "Eldense",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Albacete",
             "visitante": "Real Oviedo",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/08/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:30",
             "local": "Girona",
             "visitante": "UD Las Palmas",
