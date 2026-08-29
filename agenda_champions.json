@@ -2,653 +2,1651 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "27/08/2026"
+            "titulo": "08/09/2026"
         },
         {
             "isHeader": false,
-            "fecha": "27/08/2026",
-            "hora": "18:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "26/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/08/2026",
-            "hora": "21:00",
-            "local": "O. Lyonnais",
-            "visitante": "Fenerbahçe",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/08/2026",
-            "hora": "21:00",
-            "local": "AEK FC",
-            "visitante": "Levski Sofia",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/08/2026",
-            "hora": "21:00",
-            "local": "Viking FK",
-            "visitante": "GNK Dinamo Zagreb",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "26/08/2026",
-            "hora": "21:00",
-            "local": "NK Celje",
-            "visitante": "Slovan Bratislava",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "25/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "25/08/2026",
+            "fecha": "08/09/2026",
             "hora": "18:45",
-            "local": "Sabah FK",
-            "visitante": "Hapoel Beer Sheva",
-            "escudo1": "",
-            "escudo2": "",
+            "local": "Club Brugge",
+            "visitante": "Aston Villa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": false,
-            "fecha": "25/08/2026",
-            "hora": "21:00",
-            "local": "LASK Linz",
-            "visitante": "Celtic FC",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "25/08/2026",
-            "hora": "21:00",
-            "local": "Bodø/Glimt",
-            "visitante": "NEC Nijmegen",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "19/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/08/2026",
-            "hora": "21:00",
-            "local": "NEC Nijmegen",
-            "visitante": "Bodø/Glimt",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/08/2026",
-            "hora": "21:00",
-            "local": "Celtic FC",
+            "fecha": "08/09/2026",
+            "hora": "18:45",
+            "local": "AEK FC",
             "visitante": "LASK Linz",
-            "escudo1": "",
-            "escudo2": "",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": false,
-            "fecha": "19/08/2026",
-            "hora": "21:00",
-            "local": "Slovan Bratislava",
-            "visitante": "NK Celje",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/08/2026",
-            "hora": "21:00",
-            "local": "Hapoel Beer Sheva",
-            "visitante": "Sabah FK",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "18/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/08/2026",
-            "hora": "21:00",
-            "local": "Fenerbahçe",
-            "visitante": "O. Lyonnais",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/08/2026",
-            "hora": "21:00",
-            "local": "GNK Dinamo Zagreb",
-            "visitante": "Viking FK",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/08/2026",
-            "hora": "21:00",
-            "local": "Levski Sofia",
-            "visitante": "AEK FC",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "11/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "11/08/2026",
-            "hora": "20:00",
-            "local": "Crvena Zvezda",
-            "visitante": "Hapoel Beer Sheva",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/08/2026",
-            "hora": "18:30",
-            "local": "AGF Aarhus",
-            "visitante": "Sabah FK",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "04/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "04/08/2026",
-            "hora": "18:00",
-            "local": "Mjällby AIF",
-            "visitante": "Slovan Bratislava",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "04/08/2026",
-            "hora": "19:30",
-            "local": "Hapoel Beer Sheva",
-            "visitante": "Crvena Zvezda",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "03/08/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "03/08/2026",
-            "hora": "12:00",
-            "local": "Local",
-            "visitante": "Visitante",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "UEFA TV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "29/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "29/07/2026",
-            "hora": "20:00",
-            "local": "Górnik Zabrze",
-            "visitante": "Fenerbahçe",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "28/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "28/07/2026",
-            "hora": "21:00",
-            "local": "Shamrock Rovers",
-            "visitante": "FC Ararat-Armenia",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "21/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/07/2026",
-            "hora": "18:00",
-            "local": "Mjällby AIF",
-            "visitante": "Lincoln Red Imps",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/07/2026",
-            "hora": "19:00",
-            "local": "AGF Aarhus",
-            "visitante": "Lech Poznan",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/07/2026",
-            "hora": "20:00",
-            "local": "FC Thun",
-            "visitante": "GNK Dinamo Zagreb",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "21/07/2026",
-            "hora": "20:45",
-            "local": "KÍ Klaksvík",
-            "visitante": "Kauno Žalgiris",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "14/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/07/2026",
-            "hora": "18:00",
-            "local": "Inter Club d'Escaldes",
-            "visitante": "Lincoln Red Imps",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/07/2026",
-            "hora": "19:00",
-            "local": "Riga FC",
-            "visitante": "FC Ararat-Armenia",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/07/2026",
-            "hora": "21:00",
-            "local": "Shamrock Rovers",
-            "visitante": "Floriana FC",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "08/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "08/07/2026",
-            "hora": "17:00",
-            "local": "FC Kairat",
-            "visitante": "FK Sutjeska Nikšic",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "07/07/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/07/2026",
-            "hora": "18:00",
-            "local": "FC Ararat-Armenia",
-            "visitante": "Riga FC",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/07/2026",
-            "hora": "19:30",
-            "local": "Floriana FC",
-            "visitante": "Shamrock Rovers",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/07/2026",
-            "hora": "20:30",
-            "local": "Borac Banja Luka",
-            "visitante": "Levski Sofia",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/07/2026",
-            "hora": "20:45",
-            "local": "KÍ Klaksvík",
-            "visitante": "FC Atert Bissen",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "OneFootball PPV"
-        },
-        {
-            "isHeader": true,
-            "titulo": "30/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "30/05/2026",
-            "hora": "18:00",
-            "local": "PSG",
-            "visitante": "Arsenal",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / La 1 TVE / RTVE Play / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "06/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "06/05/2026",
-            "hora": "21:00",
-            "local": "FC Bayern",
-            "visitante": "PSG",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/05/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/05/2026",
-            "hora": "21:00",
-            "local": "Arsenal",
-            "visitante": "At. Madrid",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "29/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "29/04/2026",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "Arsenal",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "28/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "28/04/2026",
-            "hora": "21:00",
-            "local": "PSG",
-            "visitante": "FC Bayern",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones (M60 O115) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "15/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "15/04/2026",
-            "hora": "21:00",
-            "local": "Arsenal",
-            "visitante": "Sporting CP",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "15/04/2026",
-            "hora": "21:00",
-            "local": "FC Bayern",
-            "visitante": "Real Madrid",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "14/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/04/2026",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "FC Barcelona",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/04/2026",
-            "hora": "21:00",
-            "local": "Liverpool",
-            "visitante": "PSG",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "08/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "08/04/2026",
-            "hora": "21:00",
-            "local": "PSG",
-            "visitante": "Liverpool",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "08/04/2026",
-            "hora": "21:00",
-            "local": "FC Barcelona",
-            "visitante": "At. Madrid",
-            "escudo1": "",
-            "escudo2": "",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "07/04/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/04/2026",
+            "fecha": "08/09/2026",
             "hora": "21:00",
             "local": "Real Madrid",
-            "visitante": "FC Bayern",
-            "escudo1": "",
-            "escudo2": "",
+            "visitante": "Inter Milan",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
             "liga": "Champions League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones HDR (M442 O116) / M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 3 (M62 O118) / LaLiga TV Bar"
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": false,
-            "fecha": "07/04/2026",
+            "fecha": "08/09/2026",
             "hora": "21:00",
-            "local": "Sporting CP",
-            "visitante": "Arsenal",
-            "escudo1": "",
-            "escudo2": "",
+            "local": "Borussia Dortmund",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 HDR (M443 O124) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 3 (M62 O118)"
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/09/2026",
+            "hora": "21:00",
+            "local": "FC Porto",
+            "visitante": "Manchester City",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/09/2026",
+            "hora": "21:00",
+            "local": "Lille",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": true,
-            "titulo": "18/03/2026"
+            "titulo": "09/09/2026"
         },
         {
             "isHeader": false,
-            "fecha": "18/03/2026",
-            "hora": "21:00",
-            "local": "Tottenham",
-            "visitante": "At. Madrid",
-            "escudo1": "",
-            "escudo2": "",
+            "fecha": "09/09/2026",
+            "hora": "18:45",
+            "local": "FC Barcelona",
+            "visitante": "Feyenoord",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119) / LaLiga TV Bar"
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": false,
-            "fecha": "18/03/2026",
+            "fecha": "09/09/2026",
+            "hora": "18:45",
+            "local": "Stuttgart",
+            "visitante": "Viking FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/09/2026",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/09/2026",
+            "hora": "21:00",
+            "local": "Napoli",
+            "visitante": "Arsenal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/09/2026",
             "hora": "21:00",
             "local": "Liverpool",
-            "visitante": "Galatasaray",
-            "escudo1": "",
-            "escudo2": "",
+            "visitante": "At. Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
+            "canal": "Canal por confirmar"
         },
         {
             "isHeader": false,
-            "fecha": "18/03/2026",
+            "fecha": "09/09/2026",
+            "hora": "21:00",
+            "local": "Sporting CP",
+            "visitante": "Galatasaray",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "10/09/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
+            "hora": "18:45",
+            "local": "PSV Eindhoven",
+            "visitante": "Shakhtar Donetsk",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
+            "hora": "18:45",
+            "local": "Fenerbahçe",
+            "visitante": "AS Roma",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
+            "hora": "21:00",
+            "local": "Manchester Utd.",
+            "visitante": "Sabah FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
             "hora": "21:00",
             "local": "FC Bayern",
-            "visitante": "Atalanta",
-            "escudo1": "",
-            "escudo2": "",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
             "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 5 (M181 O433)"
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
+            "hora": "21:00",
+            "local": "Slavia Praha",
+            "visitante": "Lens",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/09/2026",
+            "hora": "21:00",
+            "local": "Como 1907",
+            "visitante": "RB Leipzig",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "13/10/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "18:45",
+            "local": "Lens",
+            "visitante": "Sporting CP",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "18:45",
+            "local": "Sabah FK",
+            "visitante": "Slavia Praha",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "Lille",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "Villarreal",
+            "visitante": "Napoli",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Manchester Utd.",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "Inter Milan",
+            "visitante": "Club Brugge",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "Galatasaray",
+            "visitante": "FC Barcelona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "RB Leipzig",
+            "visitante": "PSV Eindhoven",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "13/10/2026",
+            "hora": "21:00",
+            "local": "Viking FK",
+            "visitante": "FC Bayern",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "14/10/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "18:45",
+            "local": "Feyenoord",
+            "visitante": "Como 1907",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "18:45",
+            "local": "LASK Linz",
+            "visitante": "Liverpool",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Real Betis",
+            "visitante": "FC Porto",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Manchester City",
+            "visitante": "PSG",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "AS Roma",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Aston Villa",
+            "visitante": "Fenerbahçe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Shakhtar Donetsk",
+            "visitante": "AEK FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Slovan Bratislava",
+            "visitante": "Stuttgart",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "14/10/2026",
+            "hora": "21:00",
+            "local": "Bodø/Glimt",
+            "visitante": "Borussia Dortmund",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "20/10/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "18:45",
+            "local": "Fenerbahçe",
+            "visitante": "Slavia Praha",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "18:45",
+            "local": "Sabah FK",
+            "visitante": "Borussia Dortmund",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "FC Barcelona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "Napoli",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "Manchester City",
+            "visitante": "AEK FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "Liverpool",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "AS Roma",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "Stuttgart",
+            "visitante": "At. Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/10/2026",
+            "hora": "21:00",
+            "local": "FC Porto",
+            "visitante": "PSV Eindhoven",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "21/10/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "18:45",
+            "local": "Lille",
+            "visitante": "Galatasaray",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "18:45",
+            "local": "Como 1907",
+            "visitante": "Manchester Utd.",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Real Betis",
+            "visitante": "Feyenoord",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Inter Milan",
+            "visitante": "Shakhtar Donetsk",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Real Madrid",
+            "visitante": "RB Leipzig",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Aston Villa",
+            "visitante": "Viking FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "Arsenal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Sporting CP",
+            "visitante": "LASK Linz",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "21/10/2026",
+            "hora": "21:00",
+            "local": "Club Brugge",
+            "visitante": "Lens",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "03/11/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "18:45",
+            "local": "Shakhtar Donetsk",
+            "visitante": "Sporting CP",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "18:45",
+            "local": "Galatasaray",
+            "visitante": "Stuttgart",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "Villarreal",
+            "visitante": "PSG",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "FC Bayern",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "FC Barcelona",
+            "visitante": "Aston Villa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "Manchester Utd.",
+            "visitante": "AS Roma",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "Feyenoord",
+            "visitante": "Inter Milan",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "LASK Linz",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "03/11/2026",
+            "hora": "21:00",
+            "local": "Bodø/Glimt",
+            "visitante": "Lille",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "04/11/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "18:45",
+            "local": "Fenerbahçe",
+            "visitante": "Liverpool",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "18:45",
+            "local": "AEK FC",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "PSV Eindhoven",
+            "visitante": "Club Brugge",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "Borussia Dortmund",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "FC Porto",
+            "visitante": "Napoli",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "Lens",
+            "visitante": "Como 1907",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "RB Leipzig",
+            "visitante": "Manchester City",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "Slavia Praha",
+            "visitante": "Arsenal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "04/11/2026",
+            "hora": "21:00",
+            "local": "Viking FK",
+            "visitante": "Sabah FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "24/11/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "18:45",
+            "local": "Galatasaray",
+            "visitante": "Aston Villa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "18:45",
+            "local": "Bodø/Glimt",
+            "visitante": "LASK Linz",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "Borussia Dortmund",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Manchester City",
+            "visitante": "Napoli",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Real Madrid",
+            "visitante": "PSV Eindhoven",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Feyenoord",
+            "visitante": "FC Porto",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "RB Leipzig",
+            "visitante": "Lens",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Slovan Bratislava",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "24/11/2026",
+            "hora": "21:00",
+            "local": "Como 1907",
+            "visitante": "AEK FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "25/11/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "18:45",
+            "local": "Slavia Praha",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "18:45",
+            "local": "Sabah FK",
+            "visitante": "FC Barcelona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "AS Roma",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Viking FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "Inter Milan",
+            "visitante": "Stuttgart",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "Sporting CP",
+            "visitante": "Manchester Utd.",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "Shakhtar Donetsk",
+            "visitante": "Fenerbahçe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "Club Brugge",
+            "visitante": "Liverpool",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "25/11/2026",
+            "hora": "21:00",
+            "local": "Lille",
+            "visitante": "FC Bayern",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "08/12/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "18:45",
+            "local": "Villarreal",
+            "visitante": "Sabah FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "18:45",
+            "local": "Viking FK",
+            "visitante": "Feyenoord",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "Napoli",
+            "visitante": "Club Brugge",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "FC Barcelona",
+            "visitante": "Manchester City",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "AS Roma",
+            "visitante": "Sporting CP",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "Manchester Utd.",
+            "visitante": "RB Leipzig",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "Aston Villa",
+            "visitante": "PSG",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "Slavia Praha",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "08/12/2026",
+            "hora": "21:00",
+            "local": "AEK FC",
+            "visitante": "Galatasaray",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "09/12/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "18:45",
+            "local": "Real Betis",
+            "visitante": "Como 1907",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "18:45",
+            "local": "Slovan Bratislava",
+            "visitante": "Shakhtar Donetsk",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "Liverpool",
+            "visitante": "FC Porto",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "PSV Eindhoven",
+            "visitante": "At. Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "Borussia Dortmund",
+            "visitante": "Inter Milan",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "Stuttgart",
+            "visitante": "Lille",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "Lens",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "09/12/2026",
+            "hora": "21:00",
+            "local": "LASK Linz",
+            "visitante": "Fenerbahçe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "19/01/2027"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "18:45",
+            "local": "Galatasaray",
+            "visitante": "Feyenoord",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "18:45",
+            "local": "Bodø/Glimt",
+            "visitante": "At. Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "Inter Milan",
+            "visitante": "Liverpool",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "Real Madrid",
+            "visitante": "LASK Linz",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "Aston Villa",
+            "visitante": "Borussia Dortmund",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "Stuttgart",
+            "visitante": "Club Brugge",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "FC Porto",
+            "visitante": "Slavia Praha",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "Lille",
+            "visitante": "Slovan Bratislava",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "19/01/2027",
+            "hora": "21:00",
+            "local": "AEK FC",
+            "visitante": "AS Roma",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "20/01/2027"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "18:45",
+            "local": "Fenerbahçe",
+            "visitante": "Villarreal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "18:45",
+            "local": "Sabah FK",
+            "visitante": "Napoli",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Real Betis",
+            "visitante": "Arsenal",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Manchester Utd.",
+            "visitante": "FC Bayern",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Sporting CP",
+            "visitante": "FC Barcelona",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Lens",
+            "visitante": "Manchester City",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "RB Leipzig",
+            "visitante": "Shakhtar Donetsk",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Como 1907",
+            "visitante": "PSG",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "20/01/2027",
+            "hora": "21:00",
+            "local": "Viking FK",
+            "visitante": "PSV Eindhoven",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "27/01/2027"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Arsenal",
+            "visitante": "Sabah FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "PSG",
+            "visitante": "Galatasaray",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Villarreal",
+            "visitante": "Manchester Utd.",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "At. Madrid",
+            "visitante": "Fenerbahçe",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Napoli",
+            "visitante": "Viking FK",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Manchester City",
+            "visitante": "Sporting CP",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "FC Barcelona",
+            "visitante": "Como 1907",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183924-calcio-como.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Liverpool",
+            "visitante": "Lens",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "PSV Eindhoven",
+            "visitante": "Stuttgart",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "AS Roma",
+            "visitante": "Lille",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "FC Bayern",
+            "visitante": "Real Betis",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Borussia Dortmund",
+            "visitante": "AEK FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101655_borussia-dortmund.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20150805111301-aek-fc.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Feyenoord",
+            "visitante": "RB Leipzig",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Shakhtar Donetsk",
+            "visitante": "Real Madrid",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121221104358_shakhtar-donetsk.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Club Brugge",
+            "visitante": "Bodø/Glimt",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20200603232642-bodo-glimt.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Slovan Bratislava",
+            "visitante": "Inter Milan",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140720101911-slovan-bratislava.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "Slavia Praha",
+            "visitante": "Aston Villa",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/01/2027",
+            "hora": "21:00",
+            "local": "LASK Linz",
+            "visitante": "FC Porto",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240923181122-lask-linz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp",
+            "liga": "Champions League",
+            "canal": "Canal por confirmar"
         }
     ]
 }
