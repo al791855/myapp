@@ -8,43 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "16:15",
-            "local": "Athletic Club",
-            "visitante": "At. Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Rayo Vallecano",
-            "visitante": "Racing Santander",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA 2 (M57 O112) / M+ LALIGA HDR 2 (M441 O122) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Villarreal",
-            "visitante": "Deportivo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "06/09/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "06/09/2026",
-            "hora": "16:15",
             "local": "Valencia CF",
             "visitante": "FC Barcelona",
             "escudo1": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
@@ -54,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "06/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Málaga",
             "visitante": "Levante",
@@ -65,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "06/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Alavés",
             "visitante": "Osasuna",
@@ -76,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "06/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Espanyol",
             "visitante": "Sevilla FC",
