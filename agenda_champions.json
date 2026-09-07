@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "08/09/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Club Brugge",
             "visitante": "Aston Villa",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "AEK FC",
             "visitante": "LASK Linz",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Madrid",
             "visitante": "Inter Milan",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Borussia Dortmund",
             "visitante": "Villarreal",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "FC Porto",
             "visitante": "Manchester City",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "08/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Lille",
             "visitante": "Real Betis",
