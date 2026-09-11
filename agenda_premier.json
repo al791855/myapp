@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "12/09/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Liverpool",
             "visitante": "Fulham",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Chelsea",
             "visitante": "Hull City",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Aston Villa",
             "visitante": "Nottingham Forest",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Crystal Palace",
             "visitante": "Ipswich Town",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Bournemouth",
             "visitante": "Brentford",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Tottenham",
             "visitante": "Everton",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "12/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Sunderland",
             "visitante": "Arsenal",
