@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Brentford",
-            "visitante": "Chelsea",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "19/09/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "19/09/2026",
             "hora": "13:30",
             "local": "Tottenham",
             "visitante": "Aston Villa",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "19/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Everton",
             "visitante": "Ipswich Town",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "19/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Newcastle",
             "visitante": "Hull City",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "19/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Brighton",
             "visitante": "Arsenal",
@@ -65,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "19/09/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Nottingham Forest",
             "visitante": "Coventry City",
