@@ -409,23 +409,38 @@
         },
         {
             "isHeader": true,
-            "titulo": "18/10/2026"
+            "titulo": "16/10/2026"
         },
         {
             "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "Real Valladolid",
-            "visitante": "Eldense",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20140609082804-eldense.webp",
+            "fecha": "16/10/2026",
+            "hora": "20:30",
+            "local": "Leganés",
+            "visitante": "Córdoba",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": true,
+            "titulo": "17/10/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "17/10/2026",
+            "hora": "14:00",
+            "local": "Real Sociedad B",
+            "visitante": "UD Almería",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
             "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
+            "fecha": "17/10/2026",
+            "hora": "16:15",
             "local": "Eibar",
             "visitante": "Mallorca",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
@@ -435,19 +450,8 @@
         },
         {
             "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "Girona",
-            "visitante": "FC Andorra",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
+            "fecha": "17/10/2026",
+            "hora": "18:30",
             "local": "Sporting Gijón",
             "visitante": "Albacete",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
@@ -457,8 +461,8 @@
         },
         {
             "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
+            "fecha": "17/10/2026",
+            "hora": "21:00",
             "local": "UD Las Palmas",
             "visitante": "CD Castellón",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
@@ -467,9 +471,24 @@
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
+            "isHeader": true,
+            "titulo": "18/10/2026"
+        },
+        {
             "isHeader": false,
             "fecha": "18/10/2026",
-            "hora": "17:00",
+            "hora": "14:00",
+            "local": "AD Ceuta",
+            "visitante": "Real Oviedo",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073017_oviedo.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/10/2026",
+            "hora": "16:15",
             "local": "Granada CF",
             "visitante": "Cádiz CF",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
@@ -480,40 +499,29 @@
         {
             "isHeader": false,
             "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "Celta B",
-            "visitante": "CD Tenerife",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
+            "hora": "18:30",
+            "local": "Real Valladolid",
+            "visitante": "Eldense",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140609082804-eldense.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
             "isHeader": false,
             "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "Leganés",
-            "visitante": "Córdoba",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
+            "hora": "18:30",
+            "local": "Girona",
+            "visitante": "FC Andorra",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
             "isHeader": false,
             "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "Real Sociedad B",
-            "visitante": "UD Almería",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
+            "hora": "21:00",
             "local": "Burgos CF",
             "visitante": "Sabadell",
             "escudo1": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
@@ -522,13 +530,17 @@
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
         {
+            "isHeader": true,
+            "titulo": "19/10/2026"
+        },
+        {
             "isHeader": false,
-            "fecha": "18/10/2026",
-            "hora": "17:00",
-            "local": "AD Ceuta",
-            "visitante": "Real Oviedo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073017_oviedo.webp",
+            "fecha": "19/10/2026",
+            "hora": "20:30",
+            "local": "Celta B",
+            "visitante": "CD Tenerife",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
             "liga": "LaLiga Hypermotion",
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
         },
