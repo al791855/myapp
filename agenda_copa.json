@@ -2,18 +2,18 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "18/04/2026"
+            "titulo": "05/10/2026"
         },
         {
             "isHeader": false,
-            "fecha": "18/04/2026",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "Real Sociedad",
+            "fecha": "05/10/2026",
+            "hora": "13:00",
+            "local": "Local",
+            "visitante": "Visitante",
             "escudo1": "",
             "escudo2": "",
             "liga": "Copa del Rey",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / M+ LALIGA (M54 O110) / Ibai YouTube / La 1 TVE / RTVE Play / TV3 (Cataluña) / ETB1 (País Vasco) / LaLiga TV Bar"
+            "canal": "Movistar Plus+ (M7): VER PARTIDO / RFEF.es / Teledeporte / RTVE Play / RFEF TV YouTube"
         }
     ]
 }
