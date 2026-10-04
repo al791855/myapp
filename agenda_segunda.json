@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "14:00",
-            "local": "Albacete",
-            "visitante": "Eibar",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "UD Almería",
-            "visitante": "Burgos CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Sabadell",
-            "visitante": "FC Andorra",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218094019_sabadell.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Cádiz CF",
-            "visitante": "Leganés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226110211_leganes.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "04/10/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "04/10/2026",
-            "hora": "14:00",
             "local": "Real Sociedad B",
             "visitante": "Granada CF",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Sporting Gijón",
             "visitante": "Celta B",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "UD Las Palmas",
             "visitante": "Real Valladolid",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "CD Castellón",
             "visitante": "AD Ceuta",
@@ -98,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "04/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Girona",
             "visitante": "Mallorca",
