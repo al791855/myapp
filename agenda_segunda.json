@@ -7,65 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "14:00",
-            "local": "Real Sociedad B",
-            "visitante": "Granada CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Sporting Gijón",
-            "visitante": "Celta B",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "UD Las Palmas",
-            "visitante": "Real Valladolid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / M+ Cero / Replay / Replay YouTube / TV Canaria / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "CD Castellón",
-            "visitante": "AD Ceuta",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20161124011351-ad-ceuta.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO / M+ Cero 2 / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Girona",
-            "visitante": "Mallorca",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Orange Fútbol 2 (108) / M+ Cero / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/10/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/10/2026",
             "hora": "20:30",
             "local": "Córdoba",
             "visitante": "CD Tenerife",
