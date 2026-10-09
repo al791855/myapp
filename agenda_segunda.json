@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "10/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "10/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "AD Ceuta",
             "visitante": "Sabadell",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "10/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Eldense",
             "visitante": "Córdoba",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "10/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Celta B",
             "visitante": "Real Sociedad B",
