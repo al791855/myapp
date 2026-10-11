@@ -357,6 +357,17 @@
             "isHeader": false,
             "fecha": "28/10/2026",
             "hora": "20:00",
+            "local": "Sporting Hortaleza",
+            "visitante": "Sevilla FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20141009053101-sporting-hortaleza.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+            "liga": "Copa del Rey",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "28/10/2026",
+            "hora": "20:00",
             "local": "CD Covadonga",
             "visitante": "Real Valladolid",
             "escudo1": "https://static.futbolenlatv.com/img/32/20160310120304-covadonga.webp",
