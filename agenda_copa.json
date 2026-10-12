@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "13:00",
-            "local": "At. Unión Güimar",
-            "visitante": "Sporting Hortaleza",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190518110918-at-union-guimar.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20141009053101-sporting-hortaleza.webp",
-            "liga": "Copa del Rey",
-            "canal": "RFFM PLAY"
-        },
-        {
-            "isHeader": true,
             "titulo": "27/10/2026"
         },
         {
@@ -357,17 +342,6 @@
             "isHeader": false,
             "fecha": "28/10/2026",
             "hora": "20:00",
-            "local": "Sporting Hortaleza",
-            "visitante": "Sevilla FC",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20141009053101-sporting-hortaleza.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
-            "liga": "Copa del Rey",
-            "canal": "Canal por confirmar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "28/10/2026",
-            "hora": "20:00",
             "local": "CD Covadonga",
             "visitante": "Real Valladolid",
             "escudo1": "https://static.futbolenlatv.com/img/32/20160310120304-covadonga.webp",
@@ -607,6 +581,28 @@
             "visitante": "FC Andorra",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190821102838-cd-varea.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
+            "liga": "Copa del Rey",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "29/10/2026",
+            "hora": "21:00",
+            "local": "AE Prat",
+            "visitante": "Athletic Club",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20130318053509_prat.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
+            "liga": "Copa del Rey",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "29/10/2026",
+            "hora": "21:00",
+            "local": "Sporting Hortaleza",
+            "visitante": "Sevilla FC",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20141009053101-sporting-hortaleza.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
             "liga": "Copa del Rey",
             "canal": "Canal por confirmar"
         },
