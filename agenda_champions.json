@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "13/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Lens",
             "visitante": "Sporting CP",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Sabah FK",
             "visitante": "Slavia Praha",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Arsenal",
             "visitante": "Lille",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Villarreal",
             "visitante": "Napoli",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "At. Madrid",
             "visitante": "Manchester Utd.",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Inter Milan",
             "visitante": "Club Brugge",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Galatasaray",
             "visitante": "FC Barcelona",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "RB Leipzig",
             "visitante": "PSV Eindhoven",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "13/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Viking FK",
             "visitante": "FC Bayern",

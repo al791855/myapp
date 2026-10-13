@@ -2,54 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "14:00",
-            "local": "Real Valladolid",
-            "visitante": "Albacete",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240711222109-valladolid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Burgos CF",
-            "visitante": "Granada CF",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130523034010_burgos-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Real Oviedo",
-            "visitante": "Eibar",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219073017_oviedo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "CD Tenerife",
-            "visitante": "Girona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / Replay / Replay YouTube / Esport3 (Cataluña) / TV Canaria / LaLiga TV M2"
-        },
-        {
-            "isHeader": true,
             "titulo": "16/10/2026"
         },
         {
