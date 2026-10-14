@@ -8,109 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "18:45",
-            "local": "Lens",
-            "visitante": "Sporting CP",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130410092341_lens.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 2 (M61 O117)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:45",
-            "local": "Sabah FK",
-            "visitante": "Slavia Praha",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20230628175311-sabah-fk.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20140822072150-slavia-praga.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Arsenal",
-            "visitante": "Lille",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20180927105456-lille.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 5 (M181 O433)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Villarreal",
-            "visitante": "Napoli",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 3 (M62 O118) / M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "At. Madrid",
-            "visitante": "Manchester Utd.",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones (M60 O115) / M+ Liga de Campeones 4 (M180 O119) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Inter Milan",
-            "visitante": "Club Brugge",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 7 (M183 O435)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Galatasaray",
-            "visitante": "FC Barcelona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20151015094401-galatasaray.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "liga": "Champions League",
-            "canal": "Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ Liga de Campeones 2 (M61 O117) / M+ Liga de Campeones 4 (M180 O119)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "RB Leipzig",
-            "visitante": "PSV Eindhoven",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190912052302-rb-leipzig.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 8 (M184 O436)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Viking FK",
-            "visitante": "FC Bayern",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200605193354-viking-stavanger-fk.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
-            "liga": "Champions League",
-            "canal": "M+ Liga de Campeones 4 (M180 O119) / M+ Liga de Campeones 6 (M182 O434)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "14/10/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "14/10/2026",
-            "hora": "18:45",
             "local": "Feyenoord",
             "visitante": "Como 1907",
             "escudo1": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp",
@@ -120,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "LASK Linz",
             "visitante": "Liverpool",
@@ -131,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Real Betis",
             "visitante": "FC Porto",
@@ -142,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Manchester City",
             "visitante": "PSG",
@@ -153,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "AS Roma",
             "visitante": "Real Madrid",
@@ -164,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Aston Villa",
             "visitante": "Fenerbahçe",
@@ -175,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Shakhtar Donetsk",
             "visitante": "AEK FC",
@@ -186,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Slovan Bratislava",
             "visitante": "Stuttgart",
@@ -197,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "14/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Bodø/Glimt",
             "visitante": "Borussia Dortmund",
