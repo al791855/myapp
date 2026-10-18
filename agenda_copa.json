@@ -128,17 +128,6 @@
         {
             "isHeader": false,
             "fecha": "27/10/2026",
-            "hora": "20:00",
-            "local": "CD Atlético Paso",
-            "visitante": "Córdoba",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190810105510-cd-atletico-paso.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "liga": "Copa del Rey",
-            "canal": "Canal por confirmar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "27/10/2026",
             "hora": "20:30",
             "local": "Don Benito",
             "visitante": "CD Extremadura",
@@ -188,6 +177,17 @@
             "visitante": "Villarreal",
             "escudo1": "https://static.futbolenlatv.com/img/32/20131125114844-cd-manacor.webp",
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+            "liga": "Copa del Rey",
+            "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": false,
+            "fecha": "27/10/2026",
+            "hora": "21:00",
+            "local": "CD Atlético Paso",
+            "visitante": "Córdoba",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20190810105510-cd-atletico-paso.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
             "liga": "Copa del Rey",
             "canal": "Canal por confirmar"
         },
