@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "20/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Fenerbahçe",
             "visitante": "Slavia Praha",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:45",
             "local": "Sabah FK",
             "visitante": "Borussia Dortmund",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "PSG",
             "visitante": "FC Barcelona",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Napoli",
             "visitante": "Bodø/Glimt",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Manchester City",
             "visitante": "AEK FC",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Liverpool",
             "visitante": "Villarreal",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "AS Roma",
             "visitante": "Slovan Bratislava",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Stuttgart",
             "visitante": "At. Madrid",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "20/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "FC Porto",
             "visitante": "PSV Eindhoven",
