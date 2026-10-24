@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Ipswich Town",
-            "visitante": "Nottingham Forest",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "24/10/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "24/10/2026",
             "hora": "13:30",
             "local": "Aston Villa",
             "visitante": "Manchester City",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Arsenal",
             "visitante": "Everton",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Coventry City",
             "visitante": "Fulham",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "24/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Chelsea",
             "visitante": "Tottenham",
