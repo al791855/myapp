@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "27/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "CD Cuarte",
             "visitante": "Girona",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Sestao River",
             "visitante": "Espanyol",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Calamocha",
             "visitante": "CE Europa",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "UD Pinatar",
             "visitante": "Elche",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:30",
             "local": "CE Manresa",
             "visitante": "Sant Andreu",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:45",
             "local": "UD Castellonense",
             "visitante": "UD Almería",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "RSD Alcalá",
             "visitante": "UD Las Palmas",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "G. Segoviana",
             "visitante": "Cultural Leonesa",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "UD Llanera",
             "visitante": "Ponferradina",
@@ -105,7 +105,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Ciudad de Lucena",
             "visitante": "Rayo Majadahonda",
@@ -116,7 +116,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "At. Tordesillas",
             "visitante": "Mirandés",
@@ -127,7 +127,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Don Benito",
             "visitante": "CD Extremadura",
@@ -138,7 +138,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Recreativo Huelva",
             "visitante": "Rayo Vallecano",
@@ -149,7 +149,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Tudelano",
             "visitante": "Real Zaragoza",
@@ -160,7 +160,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Arosa SC",
             "visitante": "Pontevedra",
@@ -171,7 +171,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "CD Manacor",
             "visitante": "Villarreal",
@@ -182,7 +182,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "CD Atlético Paso",
             "visitante": "Córdoba",
@@ -193,7 +193,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "27/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Sporting de Alcázar",
             "visitante": "Málaga",
