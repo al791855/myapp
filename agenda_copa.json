@@ -7,208 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "CD Cuarte",
-            "visitante": "Girona",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190814084937-cd-cuarte.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240214173636-girona.webp",
-            "liga": "Copa del Rey",
-            "canal": "Aragón Play / Aragón TV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:00",
-            "local": "Sestao River",
-            "visitante": "Espanyol",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227023756_sestao.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:00",
-            "local": "Calamocha",
-            "visitante": "CE Europa",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20181126055051-calamocha.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130526121754-CE-Europa.webp",
-            "liga": "Copa del Rey",
-            "canal": "Aragón Play / Betevé (Barcelona)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:00",
-            "local": "UD Pinatar",
-            "visitante": "Elche",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20241019114222-atletico-pinatarense.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 2 (M57 O112) / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:30",
-            "local": "CE Manresa",
-            "visitante": "Sant Andreu",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20150115103517-ce-manresa-c.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073049_sant-andreu.webp",
-            "liga": "Copa del Rey",
-            "canal": "Esport3 (Cataluña)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:45",
-            "local": "UD Castellonense",
-            "visitante": "UD Almería",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20220520204103-ud-castellonense.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20190417031741-almeria.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "RSD Alcalá",
-            "visitante": "UD Las Palmas",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121219073031_rsd-alcala.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
-            "liga": "Copa del Rey",
-            "canal": "TV Canaria"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "G. Segoviana",
-            "visitante": "Cultural Leonesa",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20150617081057-gimnastica-segoviana.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130821100807-cultural-leonesa.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "UD Llanera",
-            "visitante": "Ponferradina",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20161107113033-ud-llanera.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20211013183402-ponferradina.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "Ciudad de Lucena",
-            "visitante": "Rayo Majadahonda",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20180420110159-ciudad-de-lucena.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20131217083013-rayo-majadahonda.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "At. Tordesillas",
-            "visitante": "Mirandés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20180510012341-atletico-tordecillas.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094206_mirandes.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Don Benito",
-            "visitante": "CD Extremadura",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130604113028-Don-Benito.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240811114227-cd-extremadura-1924.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Recreativo Huelva",
-            "visitante": "Rayo Vallecano",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160909025610-recreativo.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA (M54 O110) / M+ Liga de Campeones (M60 O115) / LaLiga TV M2"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Tudelano",
-            "visitante": "Real Zaragoza",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227022747_cd-tudelano.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093634_zaragoza.webp",
-            "liga": "Copa del Rey",
-            "canal": "Aragón Play / Aragón TV"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Arosa SC",
-            "visitante": "Pontevedra",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130731020447-arosa-sc.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130105041538_pontevedra.webp",
-            "liga": "Copa del Rey",
-            "canal": "* SIN TV EN DIRECTO *"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "CD Manacor",
-            "visitante": "Villarreal",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20131125114844-cd-manacor.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 2 (M57 O112) / M+ LALIGA 4 (M168 O417) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "CD Atlético Paso",
-            "visitante": "Córdoba",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20190810105510-cd-atletico-paso.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20160724122218-cordoba-cf.webp",
-            "liga": "Copa del Rey",
-            "canal": "RTVC.es"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Sporting de Alcázar",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20201016100750-sporting-alcazar-cf.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "Copa del Rey",
-            "canal": "M+ LALIGA 3 (M167 O123) / LaLiga TV M3"
-        },
-        {
-            "isHeader": true,
-            "titulo": "28/10/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "28/10/2026",
             "hora": "19:00",
             "local": "Coruxo",
             "visitante": "Zamora",
@@ -219,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Peña Sport",
             "visitante": "Huesca",
@@ -230,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Poblense",
             "visitante": "AD Ceuta",
@@ -241,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Portugalete",
             "visitante": "Real Unión",
@@ -252,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "CD Pamplona",
             "visitante": "Eibar",
@@ -263,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Utebo",
             "visitante": "Sabadell",
@@ -274,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Tarancón",
             "visitante": "Levante",
@@ -285,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Anaitasuna CD",
             "visitante": "Alavés",
@@ -296,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Numancia",
             "visitante": "Real Oviedo",
@@ -307,7 +105,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Alcoyano",
             "visitante": "Mallorca",
@@ -318,7 +116,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Amorebieta",
             "visitante": "UD Logroñés",
@@ -329,7 +127,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Trival Valderas",
             "visitante": "Leganés",
@@ -340,7 +138,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CD Covadonga",
             "visitante": "Real Valladolid",
@@ -351,7 +149,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CD Badajoz",
             "visitante": "CD Tenerife",
@@ -362,7 +160,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Calvo Sotelo Puertollano",
             "visitante": "Albacete",
@@ -373,7 +171,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CP Mijas Las Lagunas",
             "visitante": "Real Jaén",
@@ -384,7 +182,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Gimnástica Torrelavega",
             "visitante": "UD Ourense",
@@ -395,7 +193,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "CD Cieza",
             "visitante": "Granada CF",
@@ -406,7 +204,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "CD Minera",
             "visitante": "FC Cartagena",
@@ -417,7 +215,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Reus FC Reddis",
             "visitante": "Barakaldo",
@@ -428,7 +226,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Xerez",
             "visitante": "Cádiz CF",
@@ -439,7 +237,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Salamanca UDS",
             "visitante": "Celta",
@@ -450,7 +248,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Navalcarnero",
             "visitante": "Real Betis",
@@ -461,7 +259,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "28/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "UE Tavernes",
             "visitante": "Valencia CF",
