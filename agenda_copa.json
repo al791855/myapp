@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "29/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:00",
             "local": "Numancia",
             "visitante": "Real Oviedo",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:00",
             "local": "Peña Sport",
             "visitante": "Huesca",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Coruxo",
             "visitante": "Zamora",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "UD Sanse",
             "visitante": "CD Coria",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "At. Baleares",
             "visitante": "Eldense",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Poblense",
             "visitante": "AD Ceuta",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Lebrijana",
             "visitante": "Getafe",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:00",
             "local": "Atlético Calatayud",
             "visitante": "Osasuna",
@@ -94,7 +94,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "19:30",
             "local": "CD Cieza",
             "visitante": "Granada CF",
@@ -105,7 +105,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Conquense",
             "visitante": "CD Castellón",
@@ -116,7 +116,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Guijuelo",
             "visitante": "Sporting Gijón",
@@ -127,7 +127,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Real Ávila",
             "visitante": "Unionistas",
@@ -138,7 +138,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Laredo",
             "visitante": "Burgos CF",
@@ -149,7 +149,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CD Covadonga",
             "visitante": "Real Valladolid",
@@ -160,7 +160,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Antequera",
             "visitante": "Águilas FC",
@@ -171,7 +171,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CD Varea",
             "visitante": "FC Andorra",
@@ -182,7 +182,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "CP Mijas Las Lagunas",
             "visitante": "Real Jaén",
@@ -193,7 +193,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:30",
             "local": "Gimnástica Torrelavega",
             "visitante": "UD Ourense",
@@ -204,7 +204,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Xerez",
             "visitante": "Cádiz CF",
@@ -215,7 +215,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "AE Prat",
             "visitante": "Athletic Club",
@@ -226,7 +226,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Sporting Hortaleza",
             "visitante": "Sevilla FC",
@@ -237,7 +237,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Ribadesella CF",
             "visitante": "Racing Santander",
@@ -248,7 +248,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "29/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Auriense Cented",
             "visitante": "Deportivo",
