@@ -2,11 +2,11 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "31/10/2026"
+            "titulo": "Próximos Partidos"
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "13:30",
             "local": "Chelsea",
             "visitante": "Manchester Utd.",
@@ -17,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Manchester City",
             "visitante": "Brighton",
@@ -28,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Hull City",
             "visitante": "Ipswich Town",
@@ -39,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Brentford",
             "visitante": "Nottingham Forest",
@@ -50,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Bournemouth",
             "visitante": "Leeds Utd",
@@ -61,7 +61,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Coventry City",
             "visitante": "Sunderland",
@@ -72,7 +72,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Tottenham",
             "visitante": "Crystal Palace",
@@ -83,7 +83,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "31/10/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Aston Villa",
             "visitante": "Fulham",
