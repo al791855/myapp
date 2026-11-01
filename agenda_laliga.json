@@ -8,54 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "14:00",
-            "local": "Levante",
-            "visitante": "At. Madrid",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "16:15",
-            "local": "Rayo Vallecano",
-            "visitante": "Celta",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga 2 (M58 O114) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "18:30",
-            "local": "Real Betis",
-            "visitante": "Málaga",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "DAZN LaLiga (M55 O113) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "FC Barcelona",
-            "visitante": "Alavés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-            "liga": "La Liga EA Sports",
-            "canal": "M+ LALIGA (M54 O110) / Movistar Plus+ (M7): VER PARTIDO / Orange Fútbol 1 (107) / M+ LALIGA HDR (M440 O111) / LaLiga TV Bar"
-        },
-        {
-            "isHeader": true,
-            "titulo": "01/11/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "01/11/2026",
-            "hora": "14:00",
             "local": "Getafe",
             "visitante": "Sevilla FC",
             "escudo1": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
@@ -65,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "01/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Racing Santander",
             "visitante": "Real Madrid",
@@ -76,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "01/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Elche",
             "visitante": "Valencia CF",
@@ -87,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "01/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Athletic Club",
             "visitante": "Real Sociedad",
