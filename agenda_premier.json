@@ -2,21 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Newcastle",
-            "visitante": "Everton",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
             "titulo": "06/11/2026"
         },
         {
