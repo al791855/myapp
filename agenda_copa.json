@@ -125,6 +125,17 @@
         {
             "isHeader": false,
             "fecha": "10/11/2026",
+            "hora": "20:00",
+            "local": "CP Mijas Las Lagunas",
+            "visitante": "Real Jaén",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20210205182347-cp-mijas-las-lagunas.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20220812123356-real-jaen.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/11/2026",
             "hora": "21:00",
             "local": "UE Tavernes",
             "visitante": "Valencia CF",
