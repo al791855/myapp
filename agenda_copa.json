@@ -8,87 +8,6 @@
             "isHeader": false,
             "fecha": "Próximos Partidos",
             "hora": "19:00",
-            "local": "Portugalete",
-            "visitante": "Real Unión",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20140513100802-portugalete.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120146_real-union.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "Amorebieta",
-            "visitante": "UD Logroñés",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227022517_amoribieta.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227024000_ud-logrones.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Utebo",
-            "visitante": "Sabadell",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20170525053739-utebo-fc.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094019_sabadell.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "CD Minera",
-            "visitante": "FC Cartagena",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20180822032103-cd-minera.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130108015117_cartagena.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "Reus FC Reddis",
-            "visitante": "Barakaldo",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20230117214050-reus-fc-reddis.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227022705_barakaldo.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:45",
-            "local": "Calvo Sotelo Puertollano",
-            "visitante": "Albacete",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20180207101147-calvo-sotelo-puertollano.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "CD Badajoz",
-            "visitante": "CD Tenerife",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20160517035719-badajoz.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": true,
-            "titulo": "05/11/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "05/11/2026",
-            "hora": "19:00",
             "local": "Tarancón",
             "visitante": "Levante",
             "escudo1": "https://static.futbolenlatv.com/img/32/20180829035319-tarancon.webp",
@@ -98,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "05/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "20:00",
             "local": "Alcoyano",
             "visitante": "Mallorca",
