@@ -7,6 +7,39 @@
         {
             "isHeader": false,
             "fecha": "10/11/2026",
+            "hora": "19:00",
+            "local": "CD Pamplona",
+            "visitante": "Eibar",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20161115024742-cd-pamplona.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/11/2026",
+            "hora": "19:00",
+            "local": "Anaitasuna CD",
+            "visitante": "Alavés",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20201004212712-anaitasuna-cd.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/11/2026",
+            "hora": "20:00",
+            "local": "Amorebieta",
+            "visitante": "UD Logroñés",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121227022517_amoribieta.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121227024000_ud-logrones.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "10/11/2026",
             "hora": "20:00",
             "local": "Trival Valderas",
             "visitante": "Leganés",
@@ -44,6 +77,17 @@
         {
             "isHeader": false,
             "fecha": "12/11/2026",
+            "hora": "18:30",
+            "local": "Calvo Sotelo Puertollano",
+            "visitante": "Albacete",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180207101147-calvo-sotelo-puertollano.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "12/11/2026",
             "hora": "19:00",
             "local": "Navalcarnero",
             "visitante": "Real Betis",
@@ -51,6 +95,17 @@
             "escudo2": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
             "liga": "Copa del Rey",
             "canal": "Movistar Plus+ (M8): VER PARTIDO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "12/11/2026",
+            "hora": "19:00",
+            "local": "Tarancón",
+            "visitante": "Levante",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180829035319-tarancon.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
         },
         {
             "isHeader": true,
@@ -66,6 +121,76 @@
             "escudo2": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
             "liga": "Copa del Rey",
             "canal": "Canal por confirmar"
+        },
+        {
+            "isHeader": true,
+            "titulo": "18/11/2026"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "19:00",
+            "local": "Portugalete",
+            "visitante": "Real Unión",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20140513100802-portugalete.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121220120146_real-union.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "19:00",
+            "local": "Utebo",
+            "visitante": "Sabadell",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20170525053739-utebo-fc.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218094019_sabadell.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "20:00",
+            "local": "Alcoyano",
+            "visitante": "Mallorca",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121227022451_alcoyano.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "20:00",
+            "local": "CD Badajoz",
+            "visitante": "CD Tenerife",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20160517035719-badajoz.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "20:30",
+            "local": "CD Minera",
+            "visitante": "FC Cartagena",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20180822032103-cd-minera.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20130108015117_cartagena.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
+        },
+        {
+            "isHeader": false,
+            "fecha": "18/11/2026",
+            "hora": "20:30",
+            "local": "Reus FC Reddis",
+            "visitante": "Barakaldo",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20230117214050-reus-fc-reddis.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20121227022705_barakaldo.webp",
+            "liga": "Copa del Rey",
+            "canal": "APLAZADO"
         }
     ]
 }
