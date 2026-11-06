@@ -2,32 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "19:00",
-            "local": "Tarancón",
-            "visitante": "Levante",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20180829035319-tarancon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "20:00",
-            "local": "Alcoyano",
-            "visitante": "Mallorca",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121227022451_alcoyano.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218093434_mallorca.webp",
-            "liga": "Copa del Rey",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": true,
             "titulo": "10/11/2026"
         },
         {
