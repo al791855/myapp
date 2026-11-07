@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "21:00",
-            "local": "Everton",
-            "visitante": "Coventry City",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20131008053036-coventry-city.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 1 (M72) / DAZN 1 Bar (M148)"
-        },
-        {
-            "isHeader": true,
-            "titulo": "07/11/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/11/2026",
             "hora": "13:30",
             "local": "Leeds Utd",
             "visitante": "Tottenham",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Arsenal",
             "visitante": "Hull City",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:00",
             "local": "Fulham",
             "visitante": "Newcastle",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Nottingham Forest",
             "visitante": "Manchester City",

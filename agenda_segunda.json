@@ -7,21 +7,6 @@
         {
             "isHeader": false,
             "fecha": "Próximos Partidos",
-            "hora": "20:30",
-            "local": "CD Castellón",
-            "visitante": "Eibar",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130321012805_castellon.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121219071513_eibar.webp",
-            "liga": "LaLiga Hypermotion",
-            "canal": "APLAZADO"
-        },
-        {
-            "isHeader": true,
-            "titulo": "07/11/2026"
-        },
-        {
-            "isHeader": false,
-            "fecha": "07/11/2026",
             "hora": "14:00",
             "local": "Burgos CF",
             "visitante": "Celta B",
@@ -32,7 +17,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "16:15",
             "local": "Cádiz CF",
             "visitante": "Real Oviedo",
@@ -43,7 +28,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Córdoba",
             "visitante": "AD Ceuta",
@@ -54,7 +39,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "18:30",
             "local": "Leganés",
             "visitante": "Albacete",
@@ -65,7 +50,7 @@
         },
         {
             "isHeader": false,
-            "fecha": "07/11/2026",
+            "fecha": "Próximos Partidos",
             "hora": "21:00",
             "local": "Granada CF",
             "visitante": "CD Tenerife",
