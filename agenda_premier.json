@@ -2,65 +2,6 @@
     "items": [
         {
             "isHeader": true,
-            "titulo": "Próximos Partidos"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Sunderland",
-            "visitante": "Chelsea",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M73) / DAZN 2 Bar (M149)"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Brighton",
-            "visitante": "Brentford",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Crystal Palace",
-            "visitante": "Liverpool",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "15:00",
-            "local": "Ipswich Town",
-            "visitante": "Bournemouth",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-            "liga": "Premier League",
-            "canal": "Sin emitir"
-        },
-        {
-            "isHeader": false,
-            "fecha": "Próximos Partidos",
-            "hora": "17:30",
-            "local": "Manchester Utd.",
-            "visitante": "Aston Villa",
-            "escudo1": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-            "escudo2": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
-            "liga": "Premier League",
-            "canal": "DAZN 2 (M73) / DAZN 2 Bar (M149) / M+ Vamos (11 y 50) / M+ #Vamos Bar (307) / M+ Liga de Campeones (M60 O115)"
-        },
-        {
-            "isHeader": true,
             "titulo": "21/11/2026"
         },
         {
