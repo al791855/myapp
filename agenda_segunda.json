@@ -16,6 +16,17 @@
             "canal": "LALIGA TV Hypermotion (M56 O120): VER PARTIDO / LaLiga TV M2"
         },
         {
+            "isHeader": false,
+            "fecha": "Próximos Partidos",
+            "hora": "20:30",
+            "local": "UD Las Palmas",
+            "visitante": "Eldense",
+            "escudo1": "https://static.futbolenlatv.com/img/32/20121218094143_las-palmas.webp",
+            "escudo2": "https://static.futbolenlatv.com/img/32/20140609082804-eldense.webp",
+            "liga": "LaLiga Hypermotion",
+            "canal": "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO"
+        },
+        {
             "isHeader": true,
             "titulo": "13/11/2026"
         },
